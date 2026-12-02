@@ -1,0 +1,173 @@
+[
+    {
+        "Id": "sha256:37b6dd27a246e47a9a035344e831ffab0fd883a44a82912666056b3193f1aba7",
+        "RepoTags": [
+            "northwind/api:naive"
+        ],
+        "RepoDigests": [],
+        "Parent": "",
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-02T10:54:46.950922164Z",
+        "DockerVersion": "",
+        "Author": "",
+        "Config": {
+            "Hostname": "",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c"
+            ],
+            "Cmd": [
+                "/bin/sh",
+                "-c",
+                "gunicorn -b 0.0.0.0:8000 app:app"
+            ],
+            "ArgsEscaped": true,
+            "Image": "",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "OnBuild": null,
+            "Labels": null
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 504939774,
+        "GraphDriver": {
+            "Data": {
+                "LowerDir": "/var/lib/docker/overlay2/7codrck7z1yb4l866pin1irhi/diff:/var/lib/docker/overlay2/wgspu4esgmoosyi6dg1dx38z3/diff:/var/lib/docker/overlay2/mdicbaqcjpwgycjt80zfhirrv/diff:/var/lib/docker/overlay2/k1uot73nh55vqdu2kcmnyvskh/diff:/var/lib/docker/overlay2/b38da98060a8b2b974448cbc66c9b525dfc65108605ccf390797318eeec1f7a4/diff:/var/lib/docker/overlay2/ff3418b2da639baf158531b3fc6d023a77f088902ad3da6211b3dbcc88bcb8c2/diff:/var/lib/docker/overlay2/2b6d9329a2046725721dcca48d17e03b42c0f31700ae7e92fe204c50cfc81502/diff:/var/lib/docker/overlay2/ae6ee05137cf920b2388f5f61070aff537cac15e9a5ff802ed49a5ada1cf8ed7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/0ffubo2xub6gx6r7ebl905czz/merged",
+                "UpperDir": "/var/lib/docker/overlay2/0ffubo2xub6gx6r7ebl905czz/diff",
+                "WorkDir": "/var/lib/docker/overlay2/0ffubo2xub6gx6r7ebl905czz/work"
+            },
+            "Name": "overlay2"
+        },
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+                "sha256:dc8af65e94dc68431087c659ec8fe872bd0554ddbfd8c82fdab7ce035d778857",
+                "sha256:e1beed03d15a898c7106b87ab2c37ddd392bd1f69b08600b6c886b5b80bc1ae6",
+                "sha256:7283aa26293991a17d79b1cdb1da7786e3242b5caa67439cec6964ee545ff2b8",
+                "sha256:1a85895a3a848edeb724a3d24437c1341fb86c9a46e8ae4f89c67c617fdfbac7",
+                "sha256:96bf9d87281b122ade7a16047df73a2f3cd10f9f546f55ff258ec91a74aaec67",
+                "sha256:768bedf9639aae78be0cde050adfc8b11705f4e06ac1d50c6f4206f8214dd3c9",
+                "sha256:fdf305743853e0e3b2f97d07b1aa616847b866ea526dc6f77fb856a012cb9630",
+                "sha256:f78b3056df1f3336abb294ed338bb7086261fb005671b2ab36083f580fd8027e"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-02T10:54:47.240773426Z"
+        }
+    },
+    {
+        "Id": "sha256:86b351b1c92d01278a4e0418ec0469b2f4aab94ceb032e7935be9a8947acf378",
+        "RepoTags": [
+            "northwind/api:1.0.0"
+        ],
+        "RepoDigests": [],
+        "Parent": "",
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-02T10:54:47.596829721Z",
+        "DockerVersion": "",
+        "Author": "",
+        "Config": {
+            "Hostname": "",
+            "Domainname": "",
+            "User": "app",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/opt/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "APP_VERSION=1.0.0"
+            ],
+            "Cmd": [
+                "gunicorn",
+                "-b",
+                "0.0.0.0:8000",
+                "-w",
+                "2",
+                "--access-logfile",
+                "-",
+                "app:app"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "python",
+                    "-c",
+                    "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).status == 200 else 1)"
+                ],
+                "Interval": 10000000000,
+                "Timeout": 3000000000,
+                "StartPeriod": 5000000000,
+                "Retries": 3
+            },
+            "ArgsEscaped": true,
+            "Image": "",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "OnBuild": null,
+            "Labels": {
+                "org.opencontainers.image.title": "northwind-api",
+                "org.opencontainers.image.vendor": "Northwind Analytics",
+                "org.opencontainers.image.version": "1.0.0"
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 139401563,
+        "GraphDriver": {
+            "Data": {
+                "LowerDir": "/var/lib/docker/overlay2/z9tiaxp83yy0yoe4tcwedtoxz/diff:/var/lib/docker/overlay2/q0zh3srjg8snx2mp0w7fy53ey/diff:/var/lib/docker/overlay2/i0u5y2i80cfxd1gurva8tyx8h/diff:/var/lib/docker/overlay2/b38da98060a8b2b974448cbc66c9b525dfc65108605ccf390797318eeec1f7a4/diff:/var/lib/docker/overlay2/ff3418b2da639baf158531b3fc6d023a77f088902ad3da6211b3dbcc88bcb8c2/diff:/var/lib/docker/overlay2/2b6d9329a2046725721dcca48d17e03b42c0f31700ae7e92fe204c50cfc81502/diff:/var/lib/docker/overlay2/ae6ee05137cf920b2388f5f61070aff537cac15e9a5ff802ed49a5ada1cf8ed7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/dxgkkz2huime6fmrcveg83sq6/merged",
+                "UpperDir": "/var/lib/docker/overlay2/dxgkkz2huime6fmrcveg83sq6/diff",
+                "WorkDir": "/var/lib/docker/overlay2/dxgkkz2huime6fmrcveg83sq6/work"
+            },
+            "Name": "overlay2"
+        },
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+                "sha256:dc8af65e94dc68431087c659ec8fe872bd0554ddbfd8c82fdab7ce035d778857",
+                "sha256:e1beed03d15a898c7106b87ab2c37ddd392bd1f69b08600b6c886b5b80bc1ae6",
+                "sha256:7283aa26293991a17d79b1cdb1da7786e3242b5caa67439cec6964ee545ff2b8",
+                "sha256:574abd4e1e54b68e2ab7e2b2378cdc92fa0146fdae7a40f6fb5c2f0008c9771b",
+                "sha256:188cc6fac0b2fd4b9160bb2ee2588d9a6fdf950142c4385097d0d1729a7c1a96",
+                "sha256:f4826f01d92412fad0cb16cc050b538dab1bea24b938322e02c43e9e3ac5400d",
+                "sha256:93fae133d2eeb6d874b99bed17ee22626814158469c91f93b1a7e0b4d9a71dd6"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-02T10:54:47.644690498Z"
+        }
+    }
+]

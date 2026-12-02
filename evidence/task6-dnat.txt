@@ -1,0 +1,1 @@
+-A DOCKER -d 127.0.0.1/32 ! -i br-666b97b1389b -p tcp -m tcp --dport 8081 -j DNAT --to-destination 172.30.0.6:8000

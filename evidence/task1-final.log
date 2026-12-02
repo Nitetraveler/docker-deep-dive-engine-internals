@@ -1,0 +1,92 @@
+========== TASK 1 ENGINE INTERNALS ==========
+Client: Docker Engine - Community
+ Version:           27.5.1
+ API version:       1.47
+ Go version:        go1.22.11
+ Git commit:        9f9e405
+ Built:             Wed Jan 22 13:41:48 2025
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server: Docker Engine - Community
+ Engine:
+  Version:          27.5.1
+  API version:      1.47 (minimum version 1.24)
+  Go version:       go1.22.11
+  Git commit:       4c9b3b0
+  Built:            Wed Jan 22 13:41:48 2025
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+
+========== ENGINE REST API ==========
+{
+  "Version": "27.5.1",
+  "ApiVersion": "1.47",
+  "Os": "linux",
+  "Arch": "amd64"
+}
+
+========== CREATE ENGINE DEMO CONTAINER ==========
+Unable to find image 'alpine:3.20' locally
+3.20: Pulling from library/alpine
+25f1d6b1951a: Pulling fs layer
+25f1d6b1951a: Verifying Checksum
+25f1d6b1951a: Download complete
+25f1d6b1951a: Pull complete
+Digest: sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+Status: Downloaded newer image for alpine:3.20
+b9a90d801a3df8bfc42e5681408ab6c0e95de294024958cf1db19a167ac77485
+
+========== TRACE ENGINE PROCESS CHAIN ==========
+  22540       1 root     /usr/bin/containerd-shim-runc-v2 -namespace moby -id b9a90d801a3df8bfc42e5681408ab6c0e95de294024958cf1db19a167ac77485 -address /run/containerd/containerd.sock
+  22568   22540 root      \_ sleep 600
+
+========== CONTAINERD CONTAINERS ==========
+CONTAINER                                                           IMAGE    RUNTIME
+b9a90d801a3df8bfc42e5681408ab6c0e95de294024958cf1db19a167ac77485    -        io.containerd.runc.v2
+
+========== CONTAINERD TASKS ==========
+TASK                                                                PID      STATUS
+b9a90d801a3df8bfc42e5681408ab6c0e95de294024958cf1db19a167ac77485    22568    RUNNING
+
+========== DOCKER STORAGE STRUCTURE ==========
+buildkit
+containers
+engine-id
+image
+network
+overlay2
+plugins
+runtimes
+swarm
+tmp
+volumes
+
+========== LIVE RESTORE TEST ==========
+arch-demo Up Less than a second
+arch-demo Up Less than a second
+PID before: 22568
+PID after:  22568
+PASS: Container survived daemon restart
+arch-demo
+
+========== ORIGINAL TASK 1 VERIFICATION ==========
+server=27.5.1
+docker-ce
+docker-ce-cli
+group: OK
+true json-file
+10m
+
+==============================================
+ TASK 1 COMPLETED - ALL CHECKS PASSED
+==============================================

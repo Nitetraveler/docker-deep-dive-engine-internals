@@ -1,0 +1,32 @@
+# Intentional insecure lab fixtures
+.env
+.env.*
+!.env.example
+*.bin
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.netrc
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local-only sensitive evidence
+private-evidence/
+
+evidence/task1a-preparation.log

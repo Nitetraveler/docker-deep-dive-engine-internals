@@ -1,0 +1,8 @@
+create
+start
+die 3
+start
+die 3
+start
+die 3
+start

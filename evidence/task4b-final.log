@@ -1,0 +1,207 @@
+========== TASK 4.6 CACHE INVALIDATION TEST ==========
+
+========== REBUILD NAIVE IMAGE ==========
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.naive
+#1 transferring dockerfile: 237B done
+#1 WARN: JSONArgsRecommended: JSON arguments recommended for CMD to prevent unintended behavior related to OS signals (line 8)
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 101B 0.0s done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/python:3.12-slim
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.07kB done
+#5 DONE 0.0s
+
+#6 [3/6] RUN apt-get install -y build-essential curl
+#6 CACHED
+
+#7 [2/6] RUN apt-get update
+#7 CACHED
+
+#8 [4/6] WORKDIR /app
+#8 CACHED
+
+#9 [5/6] COPY . .
+#9 DONE 0.1s
+
+#10 [6/6] RUN pip install -r requirements.txt
+#10 2.225 Collecting flask==3.0.3 (from -r requirements.txt (line 1))
+#10 2.247   Downloading flask-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+#10 2.298 Collecting redis==5.0.8 (from -r requirements.txt (line 2))
+#10 2.303   Downloading redis-5.0.8-py3-none-any.whl.metadata (9.2 kB)
+#10 2.344 Collecting gunicorn==23.0.0 (from -r requirements.txt (line 3))
+#10 2.348   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+#10 2.391 Collecting Werkzeug>=3.0.0 (from flask==3.0.3->-r requirements.txt (line 1))
+#10 2.395   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#10 2.426 Collecting Jinja2>=3.1.2 (from flask==3.0.3->-r requirements.txt (line 1))
+#10 2.430   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#10 2.457 Collecting itsdangerous>=2.1.2 (from flask==3.0.3->-r requirements.txt (line 1))
+#10 2.461   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#10 2.497 Collecting click>=8.1.3 (from flask==3.0.3->-r requirements.txt (line 1))
+#10 2.501   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 2.527 Collecting blinker>=1.6.2 (from flask==3.0.3->-r requirements.txt (line 1))
+#10 2.531   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#10 2.566 Collecting packaging (from gunicorn==23.0.0->-r requirements.txt (line 3))
+#10 2.576   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#10 2.661 Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.2->flask==3.0.3->-r requirements.txt (line 1))
+#10 2.665   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#10 2.685 Downloading flask-3.0.3-py3-none-any.whl (101 kB)
+#10 2.699 Downloading redis-5.0.8-py3-none-any.whl (255 kB)
+#10 2.714 Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+#10 2.727 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#10 2.740 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 2.754 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#10 2.768 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#10 2.782 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#10 2.798 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#10 2.812 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#10 2.856 Installing collected packages: redis, packaging, MarkupSafe, itsdangerous, click, blinker, Werkzeug, Jinja2, gunicorn, flask
+#10 3.879 Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.4 Werkzeug-3.1.9 blinker-1.9.0 click-8.5.1 flask-3.0.3 gunicorn-23.0.0 itsdangerous-2.2.0 packaging-26.4 redis-5.0.8
+#10 3.880 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 3.963
+#10 3.963 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#10 3.963 [notice] To update, run: pip install --upgrade pip
+#10 DONE 4.2s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.3s done
+#11 writing image sha256:37b6dd27a246e47a9a035344e831ffab0fd883a44a82912666056b3193f1aba7 done
+#11 naming to docker.io/northwind/api:naive done
+#11 DONE 0.3s
+
+ [33m1 warning found (use docker --debug to expand):
+[0m - JSONArgsRecommended: JSON arguments recommended for CMD to prevent unintended behavior related to OS signals (line 8)
+
+========== REBUILD HARDENED IMAGE ==========
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.17kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 101B done
+#3 DONE 0.0s
+
+#4 [builder 1/5] FROM docker.io/library/python:3.12-slim
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 63B done
+#5 DONE 0.0s
+
+#6 [builder 2/5] WORKDIR /build
+#6 CACHED
+
+#7 [builder 4/5] COPY requirements.txt .
+#7 CACHED
+
+#8 [builder 5/5] RUN pip install -r requirements.txt
+#8 CACHED
+
+#9 [runtime 2/5] RUN groupadd --system --gid 10001 app  && useradd --system --uid 10001 --gid app --no-create-home --shell /usr/sbin/nologin app
+#9 CACHED
+
+#10 [runtime 3/5] COPY --from=builder /opt/venv /opt/venv
+#10 CACHED
+
+#11 [builder 3/5] RUN python -m venv /opt/venv
+#11 CACHED
+
+#12 [runtime 4/5] WORKDIR /app
+#12 CACHED
+
+#13 [runtime 5/5] COPY --chown=app:app app.py .
+#13 DONE 0.1s
+
+#14 exporting to image
+#14 exporting layers 0.0s done
+#14 writing image sha256:86b351b1c92d01278a4e0418ec0469b2f4aab94ceb032e7935be9a8947acf378 done
+#14 naming to docker.io/northwind/api:1.0.0 done
+#14 DONE 0.1s
+
+========== COMPARE DEPENDENCY CACHE ==========
+#10 [6/6] RUN pip install -r requirements.txt
+#10 2.225 Collecting flask==3.0.3 (from -r requirements.txt (line 1))
+#10 2.247   Downloading flask-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+#8 [builder 5/5] RUN pip install -r requirements.txt
+#8 CACHED
+
+PASS: Hardened dependency layer cached
+{
+  "naive_rebuild_seconds": 5,
+  "hardened_rebuild_seconds": 0
+}
+
+========== TASK 4.7 APPLICATION SMOKE TEST ==========
+1226995c78d827d1d512fddffee8b28bc58aced713f9caafd1215d36fcc2ae4e
+Waiting for container healthcheck...
+api-test Up 6 seconds (healthy)
+
+========== VERIFY HEALTH ENDPOINT ==========
+{"status":"ok"}
+true
+PASS: Health endpoint HTTP 200
+
+========== VERIFY EXPECTED REDIS FAILURE ==========
+{"detail":"ConnectionError","error":"redis unavailable","host":"1226995c78d8"}
+HTTP status: 503
+PASS: Expected HTTP 503 without Redis
+
+========== VERIFY GUNICORN PROCESS ==========
+UID                 PID                 PPID                C                   STIME               TTY                 TIME                CMD
+10001               33978               33953               9                   10:54               ?                   00:00:00            /opt/venv/bin/python /opt/venv/bin/gunicorn -b 0.0.0.0:8000 -w 2 --access-logfile - app:app
+10001               34019               33978               8                   10:54               ?                   00:00:00            /opt/venv/bin/python /opt/venv/bin/gunicorn -b 0.0.0.0:8000 -w 2 --access-logfile - app:app
+10001               34020               33978               8                   10:54               ?                   00:00:00            /opt/venv/bin/python /opt/venv/bin/gunicorn -b 0.0.0.0:8000 -w 2 --access-logfile - app:app
+/opt/venv/bin/python /opt/venv/bin/gunicorn -b 0.0.0.0:8000 -w 2 --access-logfile - app:app
+[2026-12-02 10:54:48 +0000] [1] [INFO] Starting gunicorn 23.0.0
+[2026-12-02 10:54:48 +0000] [1] [INFO] Listening at: http://0.0.0.0:8000 (1)
+[2026-12-02 10:54:48 +0000] [1] [INFO] Using worker: sync
+[2026-12-02 10:54:48 +0000] [7] [INFO] Booting worker with pid: 7
+[2026-12-02 10:54:48 +0000] [8] [INFO] Booting worker with pid: 8
+127.0.0.1 - - [02/Dec/2026:10:54:53 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+172.17.0.1 - - [02/Dec/2026:10:54:54 +0000] "GET /health HTTP/1.1" 200 16 "-" "curl/8.5.0"
+172.17.0.1 - - [02/Dec/2026:10:54:54 +0000] "GET / HTTP/1.1" 503 79 "-" "curl/8.5.0"
+api-test
+
+========== ORIGINAL TASK 4 VERIFICATION ==========
+app
+healthcheck: present
+.env not in image: OK
+size MB: 139
+
+========== SAVE IMAGE METADATA ==========
+
+========== HOST RESOURCE CHECK ==========
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.4Gi       258Mi        11Mi       2.3Gi       2.3Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G  9.3G   19G  34% /
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          11        2         721.6MB   721.6MB (100%)
+Containers      2         1         20.35kB   20.35kB (100%)
+Local Volumes   0         0         0B        0B
+Build Cache     28        0         24.16MB   24.16MB
+
+==============================================
+ TASK 4 COMPLETED - ALL CHECKS PASSED
+ MULTI-STAGE IMAGE VERIFIED
+ NON-ROOT EXECUTION VERIFIED
+ DEPENDENCY CACHE VERIFIED
+ HEALTHCHECK VERIFIED
+==============================================

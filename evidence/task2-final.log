@@ -1,0 +1,163 @@
+========== DOWNLOAD ALL REQUIRED BASE IMAGES ==========
+Downloading: alpine:3.20
+docker.io/library/alpine:3.20
+PASS: alpine:3.20
+Downloading: python:3.12-slim
+docker.io/library/python:3.12-slim
+PASS: python:3.12-slim
+Downloading: redis:7.2-alpine
+docker.io/library/redis:7.2-alpine
+PASS: redis:7.2-alpine
+Downloading: nginx:1.27-alpine
+docker.io/library/nginx:1.27-alpine
+PASS: nginx:1.27-alpine
+Downloading: registry:2.8.3
+docker.io/library/registry:2.8.3
+PASS: registry:2.8.3
+
+========== IMAGE INVENTORY ==========
+REPOSITORY:TAG       IMAGE ID       SIZE
+python:3.12-slim     d497f3e5689c   119MB
+redis:7.2-alpine     80e30606f3b7   39.1MB
+alpine:3.20          bf8527eb54c3   7.81MB
+hello-world:latest   e2ac70e7319a   10.1kB
+nginx:1.27-alpine    6769dc3a703c   48.2MB
+registry:2.8.3       26b2eb03618e   25.4MB
+
+========== IMAGE DIGEST ==========
+alpine@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+
+========== MULTI-ARCH MANIFEST ==========
+linux/amd64 sha256:c64c687cbea9300178b30c95835354e34c4e4febc4badfe27102879de0483b5e
+unknown/unknown sha256:6243dec9286873e0392f0527f96c394684dc6fa12661f0bd19253dcd5561e70a
+linux/armv6 sha256:37753b2965043543542cd9d48cba044151052ca14fa72e6cbec4edf2a1490599
+unknown/unknown sha256:91f7e880a3f5e530a270a967c469f3e4c1e2aa410de3198b25a3bdb9d151ccc7
+linux/armv7 sha256:bd05c4d38cbeb5cfb34883906276560353a6b0282fb5c4b9dd3bd40f5143d7c3
+unknown/unknown sha256:9ba6eec5a5535ea0bb7b3349150c33362479fa18027e38e4539bedeb2ff273b6
+linux/arm64v8 sha256:45e09956dc667c5eff3583c9d94830261fb1ca0be10a0a7db36266edf5de9e1d
+unknown/unknown sha256:1db32a7978cab674f63e3f771e00e092017d50892822fbba4f338fefdd9ecb05
+linux/386 sha256:4ec3ead63e75e791660b5abc4dc3bd85ebb6fc24a10d649ba05991bf34b5e80e
+unknown/unknown sha256:dca9fc0bda3467e7497cfd580f3719254ec841421a0d7ca90453efb0bea65140
+linux/ppc64le sha256:80529c2d621d6271966cfa680d104ca55349a3b1fc7a567bc7e25349a1f2f6cb
+unknown/unknown sha256:53afc103e0e4333e074f7e9e998727e352cace15d15ded1c2f2bb1b053e8f849
+linux/riscv64 sha256:c47cbcc0d9c7f68d8e19c8e4eb50252ff9722e504108d69e8c36d510e921fc26
+unknown/unknown sha256:d2e5111150653eec466eb4abfffb4c2865a83e5c40abf67b1f8d2b63b8c8473e
+linux/s390x sha256:856b20bf4946b5c8f43fc5b2ce46f39109914d9213a2832eb24cc01c76f27bbe
+unknown/unknown sha256:ba51d55642345137ba4ebf1a15623cbd26493c258e4215391f608667387247aa
+
+========== PULL BY IMMUTABLE DIGEST ==========
+docker.io/library/alpine@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc: Pulling from library/alpine
+Digest: sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+Status: Image is up to date for alpine@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+docker.io/library/alpine@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+
+========== BUILD LAYER DEMONSTRATION ==========
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 140B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.20
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/alpine:3.20
+#4 DONE 0.0s
+
+#5 [2/3] RUN echo "northwind build layer" > /etc/northwind-release
+#5 DONE 0.7s
+
+#6 [3/3] RUN apk add --no-cache curl
+#6 0.238 fetch https://dl-cdn.alpinelinux.org/alpine/v3.20/main/x86_64/APKINDEX.tar.gz
+#6 0.319 fetch https://dl-cdn.alpinelinux.org/alpine/v3.20/community/x86_64/APKINDEX.tar.gz
+#6 0.824 (1/10) Installing ca-certificates (20261020-r0)
+#6 0.841 (2/10) Installing brotli-libs (1.1.0-r2)
+#6 0.858 (3/10) Installing c-ares (1.33.1-r0)
+#6 0.863 (4/10) Installing libunistring (1.2-r0)
+#6 0.882 (5/10) Installing libidn2 (2.3.7-r0)
+#6 0.887 (6/10) Installing nghttp2-libs (1.62.1-r0)
+#6 0.892 (7/10) Installing libpsl (0.21.5-r1)
+#6 0.896 (8/10) Installing zstd-libs (1.5.6-r0)
+#6 0.909 (9/10) Installing libcurl (8.14.1-r2)
+#6 0.921 (10/10) Installing curl (8.14.1-r2)
+#6 0.928 Executing busybox-1.36.1-r31.trigger
+#6 0.936 Executing ca-certificates-20261020-r0.trigger
+#6 0.984 OK: 13 MiB in 24 packages
+#6 DONE 1.2s
+
+#7 exporting to image
+#7 exporting layers 0.1s done
+#7 writing image sha256:4abadeefb81b3247098f464041288cdd96994fa493176b316148b4fde2559b87 done
+#7 naming to docker.io/library/layer-demo:1 done
+#7 DONE 0.2s
+
+========== VERIFY SHARED BASE LAYER ==========
+Alpine layer: sha256:08bc4e534116aa76b16015484b82eac51f9a593416feae9296c8a2d4bb7aa4a2
+Demo layer:   sha256:08bc4e534116aa76b16015484b82eac51f9a593416feae9296c8a2d4bb7aa4a2
+PASS: Shared base layer
+3 layers
+CREATED BY                                      SIZE
+RUN /bin/sh -c apk add --no-cache curl # bui…   5.33MB
+RUN /bin/sh -c echo "northwind build layer" …   22B
+CMD ["/bin/sh"]                                 0B
+ADD alpine-minirootfs-3.20.10-x86_64.tar.gz …   7.81MB
+
+========== COPY-ON-WRITE DEMONSTRATION ==========
+7f7a847b039d2d665cb200e6267717f4d32d10f74d6e9dc2e22bbe7f482d143e
+C /etc
+D /etc/northwind-release
+C /root
+A /root/notes.txt
+Writable upper layer: /var/lib/docker/overlay2/4a0a743525cf3ec7bfc8031806fc2714bb998d7df0292b6fed3a2fee51129ad8/diff
+
+========== INSPECT WHITEOUT ==========
+c--------- 2 root root 0, 0 Dec  2 10:50 northwind-release
+  File: /var/lib/docker/overlay2/4a0a743525cf3ec7bfc8031806fc2714bb998d7df0292b6fed3a2fee51129ad8/diff/etc/northwind-release
+  Size: 0         	Blocks: 0          IO Block: 4096   character special file
+Device: 259,2	Inode: 1101095     Links: 2     Device type: 0,0
+Access: (0000/c---------)  Uid: (    0/    root)   Gid: (    0/    root)
+Access: 2026-12-02 10:50:39.886654443 +0000
+Modify: 2026-12-02 10:50:39.886654443 +0000
+Change: 2026-12-02 10:50:39.886654443 +0000
+ Birth: 2026-12-02 10:50:39.886654443 +0000
+hello
+
+========== VERIFY ORIGINAL IMAGE UNCHANGED ==========
+northwind build layer
+cow-demo 6B (virtual 13.1MB)
+
+========== SAVE IMAGE ARCHIVE ==========
+blobs/
+blobs/sha256/
+index.json
+manifest.json
+oci-layout
+repositories
+
+========== EXPECTED IMAGE REMOVAL FAILURE ==========
+Error response from daemon: conflict: unable to remove repository reference "layer-demo:1" (must force) - container 7f7a847b039d is using its referenced image 4abadeefb81b
+PASS: Image removal blocked by existing container
+
+========== REMOVE CONTAINER AND RELOAD IMAGE ==========
+cow-demo
+Untagged: layer-demo:1
+Deleted: sha256:4abadeefb81b3247098f464041288cdd96994fa493176b316148b4fde2559b87
+Loaded image: layer-demo:1
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          7         0         245.3MB   245.3MB (100%)
+Containers      0         0         0B        0B
+Local Volumes   0         0         0B        0B
+Build Cache     5         0         103B      103B
+
+========== ORIGINAL TASK 2 VERIFICATION ==========
+shared base layer: OK
+saved archive: OK
+PASS: Exactly 3 filesystem layers
+
+==============================================
+ TASK 2 COMPLETED - ALL CHECKS PASSED
+==============================================

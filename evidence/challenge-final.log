@@ -1,0 +1,144 @@
+========== ACCEPTANCE TEST 1: SERVICE STATUS ==========
+SERVICE   STATUS
+api       Up 31 seconds (healthy)
+api       Up 31 seconds (healthy)
+proxy     Up 25 seconds
+redis     Up 35 seconds (healthy)
+
+========== ACCEPTANCE TEST 2: LOAD BALANCING ==========
+{"host":"665a00a134d2","hits":1,"uid":10001,"version":"1.0.0"}
+{"host":"e41888bf5f54","hits":2,"uid":10001,"version":"1.0.0"}
+{"host":"e41888bf5f54","hits":3,"uid":10001,"version":"1.0.0"}
+{"host":"665a00a134d2","hits":4,"uid":10001,"version":"1.0.0"}
+{"host":"e41888bf5f54","hits":5,"uid":10001,"version":"1.0.0"}
+{"host":"665a00a134d2","hits":6,"uid":10001,"version":"1.0.0"}
+Distinct replicas: 2
+PASS: Both replicas served requests
+
+========== ACCEPTANCE TEST 3: NETWORK ISOLATION ==========
+ping: bad address 'redis'
+proxy cannot see redis: OK
+
+========== VERIFY REDIS HAS NO DEFAULT ROUTE ==========
+172.19.0.0/16 dev eth0 scope link  src 172.19.0.2
+PASS: Redis backend has no default route
+
+========== ACCEPTANCE TEST 4: PERSISTENCE ==========
+Counter before shutdown: 6
+OK
+ Container nwc-proxy-1 Stopping
+ Container nwc-proxy-1 Stopped
+ Container nwc-proxy-1 Removing
+ Container nwc-proxy-1 Removed
+ Container nwc-api-1 Stopping
+ Container nwc-api-2 Stopping
+ Container nwc-api-2 Stopped
+ Container nwc-api-2 Removing
+ Container nwc-api-1 Stopped
+ Container nwc-api-1 Removing
+ Container nwc-api-2 Removed
+ Container nwc-api-1 Removed
+ Container nwc-redis-1 Stopping
+ Container nwc-redis-1 Stopped
+ Container nwc-redis-1 Removing
+ Container nwc-redis-1 Removed
+ Network nwc_frontend Removing
+ Network nwc_backend Removing
+ Network nwc_backend Removed
+ Network nwc_frontend Removed
+PASS: Named volume retained: nwc_redis-data
+ Network nwc_backend Creating
+ Network nwc_frontend Creating
+ Network nwc_backend Created
+ Container nwc-redis-1 Creating
+ Network nwc_frontend Created
+ Container nwc-redis-1 Created
+ Container nwc-api-1 Creating
+ Container nwc-api-2 Creating
+ Container nwc-api-2 Created
+ Container nwc-proxy-1 Creating
+ Container nwc-api-1 Created
+ Container nwc-proxy-1 Created
+ Container nwc-redis-1 Starting
+ Container nwc-redis-1 Started
+ Container nwc-redis-1 Waiting
+ Container nwc-redis-1 Healthy
+ Container nwc-api-1 Starting
+ Container nwc-api-1 Started
+ Container nwc-api-2 Starting
+ Container nwc-api-2 Started
+ Container nwc-api-2 Waiting
+ Container nwc-api-1 Waiting
+ Container nwc-api-2 Healthy
+ Container nwc-api-1 Healthy
+ Container nwc-proxy-1 Starting
+ Container nwc-proxy-1 Started
+ Container nwc-api-1 Waiting
+ Container nwc-api-2 Waiting
+ Container nwc-proxy-1 Waiting
+ Container nwc-redis-1 Waiting
+ Container nwc-proxy-1 Healthy
+ Container nwc-redis-1 Healthy
+ Container nwc-api-1 Healthy
+ Container nwc-api-2 Healthy
+Counter after recreation: 6
+Counter after next request: 7
+PASS: Counter persisted across Compose down/up
+
+========== SAVE CHALLENGE EVIDENCE ==========
+{
+  "project": "nwc",
+  "replicas": 2,
+  "network_isolation_verified": true,
+  "redis_internal_network": true,
+  "counter_before_shutdown": 6,
+  "counter_after_recreation": 6,
+  "counter_after_next_request": 7,
+  "persistence_verified": true
+}
+
+========== ACCEPTANCE TEST 5: COMPOSE CLEANUP ==========
+ Container nwc-proxy-1 Stopping
+ Container nwc-proxy-1 Stopped
+ Container nwc-proxy-1 Removing
+ Container nwc-proxy-1 Removed
+ Container nwc-api-1 Stopping
+ Container nwc-api-2 Stopping
+ Container nwc-api-2 Stopped
+ Container nwc-api-2 Removing
+ Container nwc-api-2 Removed
+ Container nwc-api-1 Stopped
+ Container nwc-api-1 Removing
+ Container nwc-api-1 Removed
+ Container nwc-redis-1 Stopping
+ Container nwc-redis-1 Stopped
+ Container nwc-redis-1 Removing
+ Container nwc-redis-1 Removed
+ Network nwc_frontend Removing
+ Network nwc_backend Removing
+ Volume nwc_redis-data Removing
+ Volume nwc_redis-data Removed
+ Network nwc_backend Removed
+ Network nwc_frontend Removed
+PASS: Challenge resources removed
+
+========== VERIFY MAIN LAB PRESERVED ==========
+PASS: registry preserved
+PASS: redis preserved
+PASS: api1 preserved
+PASS: api2 preserved
+PASS: proxy preserved
+PASS: toolbox preserved
+PASS: limited preserved
+{"status":"ok"}
+
+
+==============================================
+ CHALLENGE COMPLETED - ALL CHECKS PASSED
+ TWO REPLICAS VERIFIED
+ NETWORK SEGREGATION VERIFIED
+ RUNTIME HARDENING VERIFIED
+ PERSISTENCE VERIFIED
+ CHALLENGE CLEANUP VERIFIED
+ MAIN LAB PRESERVED
+==============================================

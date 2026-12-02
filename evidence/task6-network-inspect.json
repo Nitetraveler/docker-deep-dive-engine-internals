@@ -1,0 +1,95 @@
+[
+    {
+        "Name": "northwind-net",
+        "Id": "666b97b1389b47db6604fdbb8232626bb232ec26690a00fc0ea6481c111d96a6",
+        "Created": "2026-12-02T10:56:26.207855678Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "172.30.0.0/24",
+                    "Gateway": "172.30.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "0b5e583f4e8d7c4afb7cdf0ae51e710ab21502835fe09682269d61fd13858c63": {
+                "Name": "toolbox",
+                "EndpointID": "8726aed92320322ce81b2526a3e772bba3b6d50edcc6f3dad5cc3578552220e8",
+                "MacAddress": "02:42:ac:1e:00:05",
+                "IPv4Address": "172.30.0.5/24",
+                "IPv6Address": ""
+            },
+            "4721e3e331d0bf84037659cb720e6ffc19f8adb8f54da1b5990da3beba1fe11f": {
+                "Name": "redis",
+                "EndpointID": "897fe66a837a2995bef214593c6f81492e1a133b747433af3660097b74ed5142",
+                "MacAddress": "02:42:ac:1e:00:02",
+                "IPv4Address": "172.30.0.2/24",
+                "IPv6Address": ""
+            },
+            "b4198dea9a1a6ba117064ad882bb9a65cd9160b85a8db53053d295e9f981bd2f": {
+                "Name": "api1",
+                "EndpointID": "207db971f4f49db1fe6914a36941f098efef2a5fd90feab4a0b2cf679fa19bfb",
+                "MacAddress": "02:42:ac:1e:00:03",
+                "IPv4Address": "172.30.0.3/24",
+                "IPv6Address": ""
+            },
+            "f09e6d45ce53ffd2fba07c97b85c6560862df6673133c6fc1333409c691028a8": {
+                "Name": "api2",
+                "EndpointID": "a47c22bf0b5f1e7ebd1351a91861b8b58162ea8c597df397b514376de290e756",
+                "MacAddress": "02:42:ac:1e:00:04",
+                "IPv4Address": "172.30.0.4/24",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {}
+    },
+    {
+        "Name": "mgmt-net",
+        "Id": "37e1b9135446926fa47100c931aa7c9d8e47ad1d54c62064cbc8f59a9d8c36cc",
+        "Created": "2026-12-02T10:56:26.362872478Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "172.31.0.0/24",
+                    "Gateway": "172.31.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "0b5e583f4e8d7c4afb7cdf0ae51e710ab21502835fe09682269d61fd13858c63": {
+                "Name": "toolbox",
+                "EndpointID": "cb1d7939c12e2af410cffb627cbf136e6441e74c4331cfc9e3261765d09eaca6",
+                "MacAddress": "02:42:ac:1f:00:02",
+                "IPv4Address": "172.31.0.2/24",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {}
+    }
+]

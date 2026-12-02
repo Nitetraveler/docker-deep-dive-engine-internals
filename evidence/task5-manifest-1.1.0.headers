@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Content-Length: 1991
+Content-Type: application/vnd.docker.distribution.manifest.v2+json
+Docker-Content-Digest: sha256:aec96637338ef7e43c4d24817cdb4e6fcc3296a85bb14a8bf7110ac6631dc7be
+Docker-Distribution-Api-Version: registry/2.0
+Etag: "sha256:aec96637338ef7e43c4d24817cdb4e6fcc3296a85bb14a8bf7110ac6631dc7be"
+Date: Wed, 02 Dec 2026 10:57:38 GMT

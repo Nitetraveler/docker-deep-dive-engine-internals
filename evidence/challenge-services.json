@@ -1,0 +1,115 @@
+[
+  {
+    "Command": "\"gunicorn -b 0.0.0.0\u2026\"",
+    "CreatedAt": "2026-12-02 11:06:35 +0000 UTC",
+    "Engine": "",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "1523a7d9d241",
+    "Image": "localhost:5000/northwind/api:1.0.0",
+    "Labels": "org.opencontainers.image.title=northwind-api,com.docker.compose.image=sha256:86b351b1c92d01278a4e0418ec0469b2f4aab94ceb032e7935be9a8947acf378,com.docker.compose.oneoff=False,com.docker.compose.project=nwc,com.docker.compose.version=5.8.1,org.opencontainers.image.vendor=Northwind Analytics,org.opencontainers.image.version=1.0.0,com.docker.compose.config-hash=179536e10490c540dd78e32d0e5649357774bd36cb1dc9b4921459af569a3bd0,com.docker.compose.container-number=1,com.docker.compose.depends_on=redis:service_healthy:false,com.docker.compose.project.config_files=/home/ubuntu/docker-lab/compose/compose.yaml,com.docker.compose.project.working_dir=/home/ubuntu/docker-lab/compose,com.docker.compose.service=api",
+    "LocalVolumes": "0",
+    "Mounts": "",
+    "Name": "nwc-api-1",
+    "Names": "nwc-api-1",
+    "Networks": "nwc_frontend,nwc_backend",
+    "Ports": "8000/tcp",
+    "Project": "nwc",
+    "Publishers": [
+      {
+        "URL": "",
+        "TargetPort": 8000,
+        "PublishedPort": 0,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "12 seconds ago",
+    "Service": "api",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 7 seconds (healthy)"
+  },
+  {
+    "Command": "\"gunicorn -b 0.0.0.0\u2026\"",
+    "CreatedAt": "2026-12-02 11:06:35 +0000 UTC",
+    "Engine": "",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "996aba66a3c3",
+    "Image": "localhost:5000/northwind/api:1.0.0",
+    "Labels": "com.docker.compose.project.config_files=/home/ubuntu/docker-lab/compose/compose.yaml,com.docker.compose.project.working_dir=/home/ubuntu/docker-lab/compose,com.docker.compose.version=5.8.1,org.opencontainers.image.version=1.0.0,com.docker.compose.container-number=2,com.docker.compose.image=sha256:86b351b1c92d01278a4e0418ec0469b2f4aab94ceb032e7935be9a8947acf378,com.docker.compose.oneoff=False,com.docker.compose.service=api,org.opencontainers.image.title=northwind-api,org.opencontainers.image.vendor=Northwind Analytics,com.docker.compose.config-hash=179536e10490c540dd78e32d0e5649357774bd36cb1dc9b4921459af569a3bd0,com.docker.compose.depends_on=redis:service_healthy:false,com.docker.compose.project=nwc",
+    "LocalVolumes": "0",
+    "Mounts": "",
+    "Name": "nwc-api-2",
+    "Names": "nwc-api-2",
+    "Networks": "nwc_backend,nwc_frontend",
+    "Ports": "8000/tcp",
+    "Project": "nwc",
+    "Publishers": [
+      {
+        "URL": "",
+        "TargetPort": 8000,
+        "PublishedPort": 0,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "12 seconds ago",
+    "Service": "api",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 7 seconds (healthy)"
+  },
+  {
+    "Command": "\"/docker-entrypoint.\u2026\"",
+    "CreatedAt": "2026-12-02 11:06:35 +0000 UTC",
+    "Engine": "",
+    "ExitCode": 0,
+    "Health": "",
+    "ID": "ae69a31a4667",
+    "Image": "nginx:1.27-alpine",
+    "Labels": "com.docker.compose.project=nwc,com.docker.compose.version=5.8.1,maintainer=NGINX Docker Maintainers \\[REDACTED_EMAIL]>,com.docker.compose.depends_on=api:service_healthy:false,com.docker.compose.image=sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea,com.docker.compose.project.config_files=/home/ubuntu/docker-lab/compose/compose.yaml,com.docker.compose.project.working_dir=/home/ubuntu/docker-lab/compose,com.docker.compose.service=proxy,com.docker.compose.config-hash=8ba964759ffb6e2dbe0616293009bb9a2a9922ca387539b17f7cd6fbcc0acfda,com.docker.compose.container-number=1,com.docker.compose.oneoff=False",
+    "LocalVolumes": "0",
+    "Mounts": "/home/ubuntu/d\u2026",
+    "Name": "nwc-proxy-1",
+    "Names": "nwc-proxy-1",
+    "Networks": "nwc_frontend",
+    "Ports": "127.0.0.1:9080->80/tcp",
+    "Project": "nwc",
+    "Publishers": [
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 80,
+        "PublishedPort": 9080,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "12 seconds ago",
+    "Service": "proxy",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up Less than a second"
+  },
+  {
+    "Command": "\"docker-entrypoint.s\u2026\"",
+    "CreatedAt": "2026-12-02 11:06:34 +0000 UTC",
+    "Engine": "",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "49773c60cc48",
+    "Image": "redis:7.2-alpine",
+    "Labels": "com.docker.compose.project.config_files=/home/ubuntu/docker-lab/compose/compose.yaml,com.docker.compose.project.working_dir=/home/ubuntu/docker-lab/compose,com.docker.compose.service=redis,com.docker.compose.config-hash=dba20b49cf9334107ee3efcbfda66b436c4e9fb19d5b3ef9c20b4baf0671c937,com.docker.compose.container-number=1,com.docker.compose.image=sha256:80e30606f3b71dd33a2bd4c915ad9af30882ed738815829b35a19b111a0f923d,com.docker.compose.oneoff=False,com.docker.compose.project=nwc,com.docker.compose.version=5.8.1,com.docker.compose.depends_on=",
+    "LocalVolumes": "1",
+    "Mounts": "nwc_redis-data",
+    "Name": "nwc-redis-1",
+    "Names": "nwc-redis-1",
+    "Networks": "nwc_backend",
+    "Ports": "",
+    "Project": "nwc",
+    "Publishers": [],
+    "RunningFor": "13 seconds ago",
+    "Service": "redis",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 11 seconds (healthy)"
+  }
+]

@@ -1,0 +1,112 @@
+[
+    {
+        "Name": "nwc_frontend",
+        "Id": "13d57c6bff60ea9366ad9a921b58cdd6dfa440fcb9196f0504b39964d1dcab3a",
+        "Created": "2026-12-02T11:06:34.8355528Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.19.0.0/16",
+                    "Gateway": "172.19.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "1523a7d9d2414f91838f546fa67539e547a7cb0e1ffce33e0a4547cf9b81593e": {
+                "Name": "nwc-api-1",
+                "EndpointID": "36ce24cd7979b398073ac80698a52220b40938a9a4a171b97b5dfef1572730bd",
+                "MacAddress": "02:42:ac:13:00:02",
+                "IPv4Address": "172.19.0.2/16",
+                "IPv6Address": ""
+            },
+            "996aba66a3c33004fa08e2ba001f180a74e2e8bf8c6d281db418c5681dae8fcc": {
+                "Name": "nwc-api-2",
+                "EndpointID": "3fac154ea1cbab5cc43c69003dea0d6966bbe14fccf70be070dce7039dc1501f",
+                "MacAddress": "02:42:ac:13:00:03",
+                "IPv4Address": "172.19.0.3/16",
+                "IPv6Address": ""
+            },
+            "ae69a31a4667351bbd81ff4bc907a26f2ab08796e7d63a3b52bb10f3cda02382": {
+                "Name": "nwc-proxy-1",
+                "EndpointID": "e8b0cbf117a6fedcc0df49db015cd0d5d09dc7a3d274d4bfa54449277d66361d",
+                "MacAddress": "02:42:ac:13:00:04",
+                "IPv4Address": "172.19.0.4/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.config-hash": "a1c5bd4280e968715ab9ca7be4553b5157a22826ff9ff3b50d5828f41a41fd8d",
+            "com.docker.compose.network": "frontend",
+            "com.docker.compose.project": "nwc",
+            "com.docker.compose.version": "5.8.1"
+        }
+    },
+    {
+        "Name": "nwc_backend",
+        "Id": "e9d11ef097d477bfb5ec7d14e69112e380e5a04c69a296ec2ef83d29d9d87c22",
+        "Created": "2026-12-02T11:06:34.835317895Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "1523a7d9d2414f91838f546fa67539e547a7cb0e1ffce33e0a4547cf9b81593e": {
+                "Name": "nwc-api-1",
+                "EndpointID": "5d72695ece75aeb6b57af95aff71a997395e13a5b2fdfaf551a9eaef5faf7bc8",
+                "MacAddress": "02:42:ac:12:00:03",
+                "IPv4Address": "172.18.0.3/16",
+                "IPv6Address": ""
+            },
+            "49773c60cc48aa83d08e5ff66894cea34e1fe885eb29507e425ef7516fbbe925": {
+                "Name": "nwc-redis-1",
+                "EndpointID": "8140fe2247e78bd0db9c13c663e4ddaa4d68a445a494008139c8428e762da44a",
+                "MacAddress": "02:42:ac:12:00:02",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            },
+            "996aba66a3c33004fa08e2ba001f180a74e2e8bf8c6d281db418c5681dae8fcc": {
+                "Name": "nwc-api-2",
+                "EndpointID": "cbbadf98fd440eb930d53c2c4c1c9018ff6883a4b5b631a11ab565bbb7425d55",
+                "MacAddress": "02:42:ac:12:00:04",
+                "IPv4Address": "172.18.0.4/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.config-hash": "d1a7f406ac63c828bce00c5c436605c6eb00772b768b9f679f78830c79a9fc11",
+            "com.docker.compose.network": "backend",
+            "com.docker.compose.project": "nwc",
+            "com.docker.compose.version": "5.8.1"
+        }
+    }
+]

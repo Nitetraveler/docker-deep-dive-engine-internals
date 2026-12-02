@@ -1,0 +1,73 @@
+========== CHALLENGE PREPARATION ==========
+========== CREATE DECLARATIVE COMPOSE APPLICATION ==========
+
+========== CREATE DYNAMIC DNS PROXY ==========
+
+========== VALIDATE COMPOSE CONFIGURATION ==========
+PASS: Compose configuration valid
+
+========== DEPLOY CHALLENGE APPLICATION ==========
+ Network nwc_backend Creating
+ Network nwc_frontend Creating
+ Volume nwc_redis-data Creating
+ Volume nwc_redis-data Created
+ Network nwc_frontend Created
+ Network nwc_backend Created
+ Container nwc-redis-1 Creating
+ Container nwc-redis-1 Created
+ Container nwc-api-1 Creating
+ Container nwc-api-2 Creating
+ Container nwc-api-1 Created
+ Container nwc-api-2 Created
+ Container nwc-proxy-1 Creating
+ Container nwc-proxy-1 Created
+ Container nwc-redis-1 Starting
+ Container nwc-redis-1 Started
+ Container nwc-redis-1 Waiting
+ Container nwc-redis-1 Healthy
+ Container nwc-api-1 Starting
+ Container nwc-api-1 Started
+ Container nwc-api-2 Starting
+ Container nwc-api-2 Started
+ Container nwc-api-1 Waiting
+ Container nwc-api-2 Waiting
+ Container nwc-api-1 Healthy
+ Container nwc-api-2 Healthy
+ Container nwc-proxy-1 Starting
+ Container nwc-proxy-1 Started
+ Container nwc-proxy-1 Waiting
+ Container nwc-redis-1 Waiting
+ Container nwc-api-2 Waiting
+ Container nwc-api-1 Waiting
+ Container nwc-proxy-1 Healthy
+ Container nwc-redis-1 Healthy
+ Container nwc-api-2 Healthy
+ Container nwc-api-1 Healthy
+SERVICE   STATUS
+api       Up 7 seconds (healthy)
+api       Up 7 seconds (healthy)
+proxy     Up Less than a second
+redis     Up 11 seconds (healthy)
+
+========== VERIFY REPLICA COUNT ==========
+PASS: Exactly two API replicas
+
+========== VERIFY NETWORK SEGREGATION ==========
+Internal=true
+/nwc-proxy-1 nwc_frontend
+/nwc-redis-1 nwc_backend
+/nwc-api-1 ro=true caps=[ALL] memory=268435456 cpu=500000000 pids=100
+PASS: Replica security controls verified
+/nwc-api-2 ro=true caps=[ALL] memory=268435456 cpu=500000000 pids=100
+PASS: Replica security controls verified
+
+========== VERIFY ORIGINAL STACK PRESERVED ==========
+{"status":"ok"}
+
+{"status":"ok"}
+
+PASS: Both application stacks operational
+
+==============================================
+ CHALLENGE DEPLOYMENT PASSED
+==============================================

@@ -1,0 +1,21 @@
+The push refers to repository [localhost:5000/northwind/api]
+93fae133d2ee: Preparing
+f4826f01d924: Preparing
+188cc6fac0b2: Preparing
+574abd4e1e54: Preparing
+7283aa262939: Preparing
+e1beed03d15a: Preparing
+dc8af65e94dc: Preparing
+54ae9782e24f: Preparing
+e1beed03d15a: Waiting
+dc8af65e94dc: Waiting
+54ae9782e24f: Waiting
+7283aa262939: Pushed
+f4826f01d924: Pushed
+93fae133d2ee: Pushed
+574abd4e1e54: Pushed
+dc8af65e94dc: Pushed
+188cc6fac0b2: Pushed
+e1beed03d15a: Pushed
+54ae9782e24f: Pushed
+1.0.0: digest: sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f size: 1991

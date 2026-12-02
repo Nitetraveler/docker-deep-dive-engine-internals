@@ -1,0 +1,72 @@
+========== TASK 7.1 ANONYMOUS VOLUME TRAP ==========
+4
+OK
+volume name=92f5a45cd0105b7e6ed95ab68b3ce86c47b4df3579fc1875a32124ed33a7dd0d -> /data
+redis
+fc97b1bd9e78b1dba63170ebe32bc05cc6f4eaefeb480da4d9e403a2572eb021
+hits after recreate: []
+PASS: Anonymous volume replacement loses visible data
+DRIVER    VOLUME NAME
+local     92f5a45cd0105b7e6ed95ab68b3ce86c47b4df3579fc1875a32124ed33a7dd0d
+
+========== REMOVE ONLY LAB ANONYMOUS VOLUMES ==========
+redis
+92f5a45cd0105b7e6ed95ab68b3ce86c47b4df3579fc1875a32124ed33a7dd0d
+PASS: Registry volume preserved: registry-data
+
+========== TASK 7.2 NAMED VOLUME WITH AOF ==========
+redis-data
+711107c348172d6ad27521ce54953d5719943acea4065c1de7ca953d5f7399a9
+
+========== GENERATE THREE APPLICATION REQUESTS ==========
+{"hits":1,"host":"api1","message":"Hello from Northwind","uid":10001,"version":"1.0.0"}
+
+{"hits":2,"host":"api1","message":"Hello from Northwind","uid":10001,"version":"1.0.0"}
+
+{"hits":3,"host":"api1","message":"Hello from Northwind","uid":10001,"version":"1.0.0"}
+
+PASS: Named volume counter initialized
+OK
+
+========== REPLACE REDIS CONTAINER ==========
+redis
+ddeea6c696f984f028e5b22a44304fd75d39c3c43188e8e5915eaadce41a1fd1
+Counter after replacement: 3
+PASS: Redis data survived container replacement
+/var/lib/docker/volumes/redis-data/_data
+total 16
+drwxr-xr-x 3 dnsmasq ubuntu 4096 Dec  2 10:59 .
+drwx-----x 3 root    root   4096 Dec  2 10:59 ..
+drwx------ 2 dnsmasq ubuntu 4096 Dec  2 10:59 appendonlydir
+-rw------- 1 dnsmasq ubuntu  102 Dec  2 10:59 dump.rdb
+appendonly
+yes
+
+========== TASK 7.3 HARDEN API REPLICAS ==========
+api1
+c192fbbc27c03093b686901077519ebd01ebe5a7e910f9d87c1b0d800ba4d545
+api2
+06841e4b936aed4b5369d3671aace7406098a7b19516e6fff7b7eeffe7671582
+PASS: api1 healthy
+PASS: api2 healthy
+
+========== VERIFY READ-ONLY FILESYSTEM ==========
+touch: cannot touch '/app/hack': Read-only file system
+PASS: Application filesystem write blocked
+tmp-writable
+
+========== VERIFY ZERO EFFECTIVE CAPABILITIES ==========
+CapEff:	0000000000000000
+NoNewPrivs:	1
+ro=true capdrop=[ALL] secopt=[no-new-privileges:true]
+PASS: api1 runtime security and limits
+CapEff:	0000000000000000
+NoNewPrivs:	1
+ro=true capdrop=[ALL] secopt=[no-new-privileges:true]
+PASS: api2 runtime security and limits
+
+==============================================
+ TASK 7A COMPLETED - ALL CHECKS PASSED
+ REDIS PERSISTENCE VERIFIED
+ API RUNTIME HARDENING VERIFIED
+==============================================

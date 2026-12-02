@@ -1,0 +1,129 @@
+========== TASK 5.1 CREATE PRIVATE REGISTRY ==========
+registry-data
+167074fe8979a7801d967beac44bd1ec066a1c2086dfa6739720518ffc991701
+{} HTTP 200
+
+========== TASK 5.2 PUSH VERSION 1.0.0 ==========
+The push refers to repository [localhost:5000/northwind/api]
+93fae133d2ee: Preparing
+f4826f01d924: Preparing
+188cc6fac0b2: Preparing
+574abd4e1e54: Preparing
+7283aa262939: Preparing
+e1beed03d15a: Preparing
+dc8af65e94dc: Preparing
+54ae9782e24f: Preparing
+e1beed03d15a: Waiting
+dc8af65e94dc: Waiting
+54ae9782e24f: Waiting
+7283aa262939: Pushed
+f4826f01d924: Pushed
+93fae133d2ee: Pushed
+574abd4e1e54: Pushed
+dc8af65e94dc: Pushed
+188cc6fac0b2: Pushed
+e1beed03d15a: Pushed
+54ae9782e24f: Pushed
+1.0.0: digest: sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f size: 1991
+
+========== BUILD AND PUSH VERSION 1.1.0 ==========
+sha256:8ef0c417700bef3b884e9d414b9020cd3d312d354c6b7b98f5b54b8cb24e143e
+The push refers to repository [localhost:5000/northwind/api]
+e6519e42ac8b: Preparing
+5fe236a01593: Preparing
+84d9da6bb6e5: Preparing
+e880d189b1eb: Preparing
+7283aa262939: Preparing
+e1beed03d15a: Preparing
+dc8af65e94dc: Preparing
+54ae9782e24f: Preparing
+e1beed03d15a: Waiting
+dc8af65e94dc: Waiting
+54ae9782e24f: Waiting
+7283aa262939: Layer already exists
+e1beed03d15a: Layer already exists
+dc8af65e94dc: Layer already exists
+54ae9782e24f: Layer already exists
+e880d189b1eb: Pushed
+5fe236a01593: Pushed
+e6519e42ac8b: Pushed
+84d9da6bb6e5: Pushed
+1.1.0: digest: sha256:aec96637338ef7e43c4d24817cdb4e6fcc3296a85bb14a8bf7110ac6631dc7be size: 1991
+
+========== VERIFY IDENTICAL FILESYSTEM LAYERS ==========
+========== TASK 5 RECOVERY ==========
+
+========== VERIFY ACTUAL LAYER DEDUPLICATION ==========
+{
+  "v1_layers": 8,
+  "v2_layers": 8,
+  "shared_layers": 4
+}
+true
+PASS: Actual filesystem layer sharing verified
+
+========== VERIFY REGISTRY PUSH DEDUPLICATION ==========
+7283aa262939: Layer already exists
+e1beed03d15a: Layer already exists
+dc8af65e94dc: Layer already exists
+54ae9782e24f: Layer already exists
+PASS: Registry reused existing layers
+
+========== VERIFY REGISTRY CATALOG ==========
+{
+  "repositories": [
+    "northwind/api"
+  ]
+}
+{
+  "name": "northwind/api",
+  "tags": [
+    "1.1.0",
+    "1.0.0"
+  ]
+}
+
+========== VERIFY IMMUTABLE DIGESTS ==========
+Docker-Content-Digest: sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f
+Docker-Content-Digest: sha256:aec96637338ef7e43c4d24817cdb4e6fcc3296a85bb14a8bf7110ac6631dc7be
+PASS: Distinct immutable digests
+localhost:5000/northwind/api@sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f
+PASS: Local and registry digests match
+
+========== DEPLOY BY IMMUTABLE DIGEST ==========
+Untagged: localhost:5000/northwind/api:1.0.0
+Untagged: localhost:5000/northwind/api@sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f
+localhost:5000/northwind/api@sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f: Pulling from northwind/api
+Digest: sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f
+Status: Downloaded newer image for localhost:5000/northwind/api@sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f
+localhost:5000/northwind/api@sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f
+Deployed version: 1.0.0
+PASS: Immutable digest deployment
+
+========== SAVE REGISTRY REPORT ==========
+{
+  "registry": "localhost:5000",
+  "repository": "northwind/api",
+  "versions": {
+    "1.0.0": "sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f",
+    "1.1.0": "sha256:aec96637338ef7e43c4d24817cdb4e6fcc3296a85bb14a8bf7110ac6631dc7be"
+  },
+  "layer_comparison": {
+    "v1_layers": 8,
+    "v2_layers": 8,
+    "shared_layers": 4
+  },
+  "digest_deployment_verified": true
+}
+
+========== ORIGINAL TASK 5 VERIFICATION ==========
+catalog: OK
+1.0.0,1.1.0
+unless-stopped
+
+==============================================
+ TASK 5 COMPLETED - ALL CHECKS PASSED
+ PRIVATE REGISTRY VERIFIED
+ LAYER DEDUPLICATION VERIFIED
+ IMMUTABLE DIGEST DEPLOYMENT VERIFIED
+==============================================

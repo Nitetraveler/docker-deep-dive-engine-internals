@@ -1,0 +1,34 @@
+GENERATED: portfolio/architecture/01-engine.png
+GENERATED: portfolio/architecture/02-image-layers.png
+GENERATED: portfolio/architecture/03-isolation.png
+GENERATED: portfolio/architecture/04-build.png
+GENERATED: portfolio/architecture/05-registry.png
+GENERATED: portfolio/architecture/06-network.png
+GENERATED: portfolio/architecture/07-storage.png
+GENERATED: portfolio/architecture/08-compose.png
+GENERATED: portfolio/analytics/09-validation.png
+GENERATED: portfolio/analytics/10-image-sizes.png
+GENERATED: portfolio/analytics/11-registry-layers.png
+GENERATED: portfolio/analytics/12-backup-restore.png
+GENERATED: portfolio/analytics/13-compose-persistence.png
+GENERATED: portfolio/analytics/14-memory-limits.png
+GENERATED: portfolio/analytics/15-replica-count.png
+GENERATED: portfolio/analytics/16-validation-recovery.png
+GENERATED: portfolio/security/17-runtime-hardening.png
+GENERATED: portfolio/security/18-cgroup-controls.png
+GENERATED: portfolio/security/19-image-security.png
+GENERATED: portfolio/security/20-network-security.png
+GENERATED: portfolio/security/21-daemon-security.png
+GENERATED: portfolio/security/22-dns-recovery.png
+GENERATED: portfolio/security/23-incidents.png
+GENERATED: portfolio/security/24-disaster-recovery.png
+GENERATED: portfolio/summary/25-executive-dashboard.png
+GENERATED: portfolio/summary/26-platform-summary.png
+GENERATED: portfolio/summary/27-application-summary.png
+GENERATED: portfolio/summary/28-challenge-summary.png
+GENERATED: portfolio/summary/29-skills-summary.png
+GENERATED: portfolio/summary/30-completion-certificate.png
+=======================================================
+PASS: ALL 30 PROFESSIONAL GRAPHICS GENERATED
+AUTHOR: Tariq Hussain
+=======================================================

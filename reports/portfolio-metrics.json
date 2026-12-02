@@ -1,0 +1,63 @@
+{
+  "author": "Tariq Hussain",
+  "project": "Docker Deep Dive I",
+  "completion_date": "2026-12-02",
+  "reports": {
+    "challenge-results": {
+      "project": "nwc",
+      "replicas": 2,
+      "network_isolation_verified": true,
+      "redis_internal_network": true,
+      "counter_before_shutdown": 6,
+      "counter_after_recreation": 6,
+      "counter_after_next_request": 7,
+      "persistence_verified": true
+    },
+    "final-validation": {
+      "author": "Tariq Hussain",
+      "total_checks": 37,
+      "passed": 37,
+      "failed": 0,
+      "score_percent": 100,
+      "original_validator_sha256": "1fc3e675b40234a5586a324926ad9309879d9128810160c0beb593dae46c3788",
+      "challenge": "PASS"
+    },
+    "task4-cache-comparison": {
+      "naive_rebuild_seconds": 5,
+      "hardened_rebuild_seconds": 0
+    },
+    "task4-image-comparison": {
+      "naive_bytes": 557368790,
+      "hardened_bytes": 139401539,
+      "saved_bytes": 417967251,
+      "reduction_percent": 74.98935327900222,
+      "naive_build_seconds": 38,
+      "hardened_build_seconds": 9
+    },
+    "task5-layer-comparison": {
+      "v1_layers": 8,
+      "v2_layers": 8,
+      "shared_layers": 4
+    },
+    "task5-registry": {
+      "registry": "localhost:5000",
+      "repository": "northwind/api",
+      "versions": {
+        "1.0.0": "sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f",
+        "1.1.0": "sha256:aec96637338ef7e43c4d24817cdb4e6fcc3296a85bb14a8bf7110ac6631dc7be"
+      },
+      "layer_comparison": {
+        "v1_layers": 8,
+        "v2_layers": 8,
+        "shared_layers": 4
+      },
+      "digest_deployment_verified": true
+    },
+    "task7-backup-restore": {
+      "live_counter": 10,
+      "restored_counter": 10,
+      "backup_bytes": 473,
+      "restoration_verified": true
+    }
+  }
+}

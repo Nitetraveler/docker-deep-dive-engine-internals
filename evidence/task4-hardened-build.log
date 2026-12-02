@@ -1,0 +1,89 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.17kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 101B done
+#3 DONE 0.0s
+
+#4 [builder 1/5] FROM docker.io/library/python:3.12-slim
+#4 CACHED
+
+#5 [internal] load build context
+#5 transferring context: 63B 0.0s done
+#5 DONE 0.0s
+
+#6 [runtime 2/5] RUN groupadd --system --gid 10001 app  && useradd --system --uid 10001 --gid app --no-create-home --shell /usr/sbin/nologin app
+#6 ...
+
+#7 [builder 2/5] WORKDIR /build
+#7 DONE 0.0s
+
+#8 [builder 3/5] RUN python -m venv /opt/venv
+#8 ...
+
+#6 [runtime 2/5] RUN groupadd --system --gid 10001 app  && useradd --system --uid 10001 --gid app --no-create-home --shell /usr/sbin/nologin app
+#6 0.472 useradd warning: app's uid 10001 is greater than SYS_UID_MAX 999
+#6 DONE 0.5s
+
+#8 [builder 3/5] RUN python -m venv /opt/venv
+#8 DONE 4.6s
+
+#9 [builder 4/5] COPY requirements.txt .
+#9 DONE 0.1s
+
+#10 [builder 5/5] RUN pip install -r requirements.txt
+#10 0.724 Collecting flask==3.0.3 (from -r requirements.txt (line 1))
+#10 0.746   Downloading flask-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+#10 0.780 Collecting redis==5.0.8 (from -r requirements.txt (line 2))
+#10 0.784   Downloading redis-5.0.8-py3-none-any.whl.metadata (9.2 kB)
+#10 0.804 Collecting gunicorn==23.0.0 (from -r requirements.txt (line 3))
+#10 0.808   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+#10 0.842 Collecting Werkzeug>=3.0.0 (from flask==3.0.3->-r requirements.txt (line 1))
+#10 0.846   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#10 0.861 Collecting Jinja2>=3.1.2 (from flask==3.0.3->-r requirements.txt (line 1))
+#10 0.865   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#10 0.874 Collecting itsdangerous>=2.1.2 (from flask==3.0.3->-r requirements.txt (line 1))
+#10 0.879   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#10 0.897 Collecting click>=8.1.3 (from flask==3.0.3->-r requirements.txt (line 1))
+#10 0.901   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 0.909 Collecting blinker>=1.6.2 (from flask==3.0.3->-r requirements.txt (line 1))
+#10 0.913   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#10 0.931 Collecting packaging (from gunicorn==23.0.0->-r requirements.txt (line 3))
+#10 0.936   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#10 1.025 Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.2->flask==3.0.3->-r requirements.txt (line 1))
+#10 1.029   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#10 1.041 Downloading flask-3.0.3-py3-none-any.whl (101 kB)
+#10 1.047 Downloading redis-5.0.8-py3-none-any.whl (255 kB)
+#10 1.054 Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+#10 1.059 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#10 1.063 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 1.069 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#10 1.074 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#10 1.081 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#10 1.086 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#10 1.091 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#10 1.120 Installing collected packages: redis, packaging, MarkupSafe, itsdangerous, click, blinker, Werkzeug, Jinja2, gunicorn, flask
+#10 2.133 Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.4 Werkzeug-3.1.9 blinker-1.9.0 click-8.5.1 flask-3.0.3 gunicorn-23.0.0 itsdangerous-2.2.0 packaging-26.4 redis-5.0.8
+#10 DONE 2.3s
+
+#11 [runtime 3/5] COPY --from=builder /opt/venv /opt/venv
+#11 DONE 0.3s
+
+#12 [runtime 4/5] WORKDIR /app
+#12 DONE 0.0s
+
+#13 [runtime 5/5] COPY --chown=app:app app.py .
+#13 DONE 0.1s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 0.3s done
+#14 writing image sha256:cebed57d99ddf58987be6d68ac5685898a5378e25d4b99677399db71b95b60bc done
+#14 naming to docker.io/northwind/api:1.0.0 done
+#14 DONE 0.3s

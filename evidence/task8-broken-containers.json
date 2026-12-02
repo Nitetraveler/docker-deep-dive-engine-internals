@@ -1,0 +1,947 @@
+[
+    {
+        "Id": "b90cb190a32f1b973b9094cebfce1d6db489c52ba1f5ca3d58cb565576c85c01",
+        "Created": "2026-12-02T11:04:33.295807689Z",
+        "Path": "gunicorn",
+        "Args": [
+            "-b",
+            "0.0.0.0:8000",
+            "-w",
+            "2",
+            "--access-logfile",
+            "-",
+            "app:app"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 57289,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-02T11:04:33.430878563Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-02T11:04:38.63903315Z",
+                        "End": "2026-12-02T11:04:39.047874675Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:86b351b1c92d01278a4e0418ec0469b2f4aab94ceb032e7935be9a8947acf378",
+        "ResolvConfPath": "/var/lib/docker/containers/b90cb190a32f1b973b9094cebfce1d6db489c52ba1f5ca3d58cb565576c85c01/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/b90cb190a32f1b973b9094cebfce1d6db489c52ba1f5ca3d58cb565576c85c01/hostname",
+        "HostsPath": "/var/lib/docker/containers/b90cb190a32f1b973b9094cebfce1d6db489c52ba1f5ca3d58cb565576c85c01/hosts",
+        "LogPath": "/var/lib/docker/containers/b90cb190a32f1b973b9094cebfce1d6db489c52ba1f5ca3d58cb565576c85c01/b90cb190a32f1b973b9094cebfce1d6db489c52ba1f5ca3d58cb565576c85c01-json.log",
+        "Name": "/nw-report",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {
+                    "max-file": "3",
+                    "max-size": "10m"
+                }
+            },
+            "NetworkMode": "northwind-net",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": [],
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": [],
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "LowerDir": "/var/lib/docker/overlay2/33e11e7f3ea378f3e8f2e79cc0505d09acd3750bf195a0e54bd202c722979639-init/diff:/var/lib/docker/overlay2/dxgkkz2huime6fmrcveg83sq6/diff:/var/lib/docker/overlay2/z9tiaxp83yy0yoe4tcwedtoxz/diff:/var/lib/docker/overlay2/q0zh3srjg8snx2mp0w7fy53ey/diff:/var/lib/docker/overlay2/i0u5y2i80cfxd1gurva8tyx8h/diff:/var/lib/docker/overlay2/b38da98060a8b2b974448cbc66c9b525dfc65108605ccf390797318eeec1f7a4/diff:/var/lib/docker/overlay2/ff3418b2da639baf158531b3fc6d023a77f088902ad3da6211b3dbcc88bcb8c2/diff:/var/lib/docker/overlay2/2b6d9329a2046725721dcca48d17e03b42c0f31700ae7e92fe204c50cfc81502/diff:/var/lib/docker/overlay2/ae6ee05137cf920b2388f5f61070aff537cac15e9a5ff802ed49a5ada1cf8ed7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/33e11e7f3ea378f3e8f2e79cc0505d09acd3750bf195a0e54bd202c722979639/merged",
+                "UpperDir": "/var/lib/docker/overlay2/33e11e7f3ea378f3e8f2e79cc0505d09acd3750bf195a0e54bd202c722979639/diff",
+                "WorkDir": "/var/lib/docker/overlay2/33e11e7f3ea378f3e8f2e79cc0505d09acd3750bf195a0e54bd202c722979639/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "b90cb190a32f",
+            "Domainname": "",
+            "User": "app",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "REDIS_HOST=redis-db",
+                "PATH=/opt/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "APP_VERSION=1.0.0"
+            ],
+            "Cmd": [
+                "gunicorn",
+                "-b",
+                "0.0.0.0:8000",
+                "-w",
+                "2",
+                "--access-logfile",
+                "-",
+                "app:app"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "python",
+                    "-c",
+                    "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).status == 200 else 1)"
+                ],
+                "Interval": 10000000000,
+                "Timeout": 3000000000,
+                "StartPeriod": 5000000000,
+                "Retries": 3
+            },
+            "Image": "localhost:5000/northwind/api:1.0.0",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "OnBuild": null,
+            "Labels": {
+                "org.opencontainers.image.title": "northwind-api",
+                "org.opencontainers.image.vendor": "Northwind Analytics",
+                "org.opencontainers.image.version": "1.0.0"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "989741c64e2aa09e9ee9d4d326f94223a63606141cac6adbf8ddfa2147c9f965",
+            "SandboxKey": "/var/run/docker/netns/989741c64e2a",
+            "Ports": {
+                "8000/tcp": null
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "northwind-net": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": null,
+                    "MacAddress": "02:42:ac:1e:00:07",
+                    "DriverOpts": null,
+                    "NetworkID": "666b97b1389b47db6604fdbb8232626bb232ec26690a00fc0ea6481c111d96a6",
+                    "EndpointID": "9f0020182bb98e34c3f7bc637a7e3ab6046b374de7a47fe1bf7d8a2b9823a7ca",
+                    "Gateway": "172.30.0.1",
+                    "IPAddress": "172.30.0.7",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "nw-report",
+                        "b90cb190a32f"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "e082f0d85ed04185bfde3901bb5243b05c7455c5db1e6919a852b7f954d6e88e",
+        "Created": "2026-12-02T11:04:33.670352805Z",
+        "Path": "python",
+        "Args": [
+            "-c",
+            "data = b'x' * (100 * 1024 * 1024); print('processed', len(data))"
+        ],
+        "State": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": true,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 137,
+            "Error": "",
+            "StartedAt": "2026-12-02T11:04:33.803875226Z",
+            "FinishedAt": "2026-12-02T11:04:34.251857102Z"
+        },
+        "Image": "sha256:d497f3e5689c500c07dd6c13dee73cd21ed4da604e09ecd99059843c09ab8cd6",
+        "ResolvConfPath": "/var/lib/docker/containers/e082f0d85ed04185bfde3901bb5243b05c7455c5db1e6919a852b7f954d6e88e/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/e082f0d85ed04185bfde3901bb5243b05c7455c5db1e6919a852b7f954d6e88e/hostname",
+        "HostsPath": "/var/lib/docker/containers/e082f0d85ed04185bfde3901bb5243b05c7455c5db1e6919a852b7f954d6e88e/hosts",
+        "LogPath": "/var/lib/docker/containers/e082f0d85ed04185bfde3901bb5243b05c7455c5db1e6919a852b7f954d6e88e/e082f0d85ed04185bfde3901bb5243b05c7455c5db1e6919a852b7f954d6e88e-json.log",
+        "Name": "/nw-batch",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {
+                    "max-file": "3",
+                    "max-size": "10m"
+                }
+            },
+            "NetworkMode": "bridge",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": [],
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 33554432,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 33554432,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": [],
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "LowerDir": "/var/lib/docker/overlay2/5ae71cfada35c4138bac52d8e3d1ba1c407b560d27d1c26c14bd99ee0e8d74da-init/diff:/var/lib/docker/overlay2/b38da98060a8b2b974448cbc66c9b525dfc65108605ccf390797318eeec1f7a4/diff:/var/lib/docker/overlay2/ff3418b2da639baf158531b3fc6d023a77f088902ad3da6211b3dbcc88bcb8c2/diff:/var/lib/docker/overlay2/2b6d9329a2046725721dcca48d17e03b42c0f31700ae7e92fe204c50cfc81502/diff:/var/lib/docker/overlay2/ae6ee05137cf920b2388f5f61070aff537cac15e9a5ff802ed49a5ada1cf8ed7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/5ae71cfada35c4138bac52d8e3d1ba1c407b560d27d1c26c14bd99ee0e8d74da/merged",
+                "UpperDir": "/var/lib/docker/overlay2/5ae71cfada35c4138bac52d8e3d1ba1c407b560d27d1c26c14bd99ee0e8d74da/diff",
+                "WorkDir": "/var/lib/docker/overlay2/5ae71cfada35c4138bac52d8e3d1ba1c407b560d27d1c26c14bd99ee0e8d74da/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "e082f0d85ed0",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c"
+            ],
+            "Cmd": [
+                "python",
+                "-c",
+                "data = b'x' * (100 * 1024 * 1024); print('processed', len(data))"
+            ],
+            "Image": "python:3.12-slim",
+            "Volumes": null,
+            "WorkingDir": "",
+            "Entrypoint": null,
+            "OnBuild": null,
+            "Labels": {}
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "",
+            "SandboxKey": "",
+            "Ports": {},
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "bridge": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": null,
+                    "MacAddress": "",
+                    "DriverOpts": null,
+                    "NetworkID": "d0eaa96df6b74c38587d63ffbf55dbc664bcecdb954ee02fd4ec42b6e077facf",
+                    "EndpointID": "",
+                    "Gateway": "",
+                    "IPAddress": "",
+                    "IPPrefixLen": 0,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": null
+                }
+            }
+        }
+    },
+    {
+        "Id": "274e9bf3b8e33a840f1f3e19d854b8c9680e8caf8622ec57febef2fc4642b87d",
+        "Created": "2026-12-02T11:04:34.100335246Z",
+        "Path": "gunicorn",
+        "Args": [
+            "-b",
+            "0.0.0.0:8000",
+            "-w",
+            "2",
+            "--access-logfile",
+            "-",
+            "app:app"
+        ],
+        "State": {
+            "Status": "created",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 128,
+            "Error": "driver failed programming external connectivity on endpoint nw-admin (b063f9d323c82986eb02a4c62d3ee31a31705759a03b43a34c320baa73aad13d): Bind for 127.0.0.1:8080 failed: port is already allocated",
+            "StartedAt": "0001-01-01T00:00:00Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:86b351b1c92d01278a4e0418ec0469b2f4aab94ceb032e7935be9a8947acf378",
+        "ResolvConfPath": "/var/lib/docker/containers/274e9bf3b8e33a840f1f3e19d854b8c9680e8caf8622ec57febef2fc4642b87d/resolv.conf",
+        "HostnamePath": "",
+        "HostsPath": "/var/lib/docker/containers/274e9bf3b8e33a840f1f3e19d854b8c9680e8caf8622ec57febef2fc4642b87d/hosts",
+        "LogPath": "/var/lib/docker/containers/274e9bf3b8e33a840f1f3e19d854b8c9680e8caf8622ec57febef2fc4642b87d/274e9bf3b8e33a840f1f3e19d854b8c9680e8caf8622ec57febef2fc4642b87d-json.log",
+        "Name": "/nw-admin",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {
+                    "max-file": "3",
+                    "max-size": "10m"
+                }
+            },
+            "NetworkMode": "northwind-net",
+            "PortBindings": {
+                "8000/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "8080"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": [],
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": [],
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "LowerDir": "/var/lib/docker/overlay2/9bbc70825630d4ebeb50c5c90dcc75b29a635f714694e6b20fd1a2aa0d2f7bd7-init/diff:/var/lib/docker/overlay2/dxgkkz2huime6fmrcveg83sq6/diff:/var/lib/docker/overlay2/z9tiaxp83yy0yoe4tcwedtoxz/diff:/var/lib/docker/overlay2/q0zh3srjg8snx2mp0w7fy53ey/diff:/var/lib/docker/overlay2/i0u5y2i80cfxd1gurva8tyx8h/diff:/var/lib/docker/overlay2/b38da98060a8b2b974448cbc66c9b525dfc65108605ccf390797318eeec1f7a4/diff:/var/lib/docker/overlay2/ff3418b2da639baf158531b3fc6d023a77f088902ad3da6211b3dbcc88bcb8c2/diff:/var/lib/docker/overlay2/2b6d9329a2046725721dcca48d17e03b42c0f31700ae7e92fe204c50cfc81502/diff:/var/lib/docker/overlay2/ae6ee05137cf920b2388f5f61070aff537cac15e9a5ff802ed49a5ada1cf8ed7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/9bbc70825630d4ebeb50c5c90dcc75b29a635f714694e6b20fd1a2aa0d2f7bd7/merged",
+                "UpperDir": "/var/lib/docker/overlay2/9bbc70825630d4ebeb50c5c90dcc75b29a635f714694e6b20fd1a2aa0d2f7bd7/diff",
+                "WorkDir": "/var/lib/docker/overlay2/9bbc70825630d4ebeb50c5c90dcc75b29a635f714694e6b20fd1a2aa0d2f7bd7/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "274e9bf3b8e3",
+            "Domainname": "",
+            "User": "app",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "REDIS_HOST=redis",
+                "PATH=/opt/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "APP_VERSION=1.0.0"
+            ],
+            "Cmd": [
+                "gunicorn",
+                "-b",
+                "0.0.0.0:8000",
+                "-w",
+                "2",
+                "--access-logfile",
+                "-",
+                "app:app"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "python",
+                    "-c",
+                    "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).status == 200 else 1)"
+                ],
+                "Interval": 10000000000,
+                "Timeout": 3000000000,
+                "StartPeriod": 5000000000,
+                "Retries": 3
+            },
+            "Image": "localhost:5000/northwind/api:1.0.0",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "OnBuild": null,
+            "Labels": {
+                "org.opencontainers.image.title": "northwind-api",
+                "org.opencontainers.image.vendor": "Northwind Analytics",
+                "org.opencontainers.image.version": "1.0.0"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "",
+            "SandboxKey": "",
+            "Ports": {},
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "northwind-net": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": null,
+                    "MacAddress": "",
+                    "DriverOpts": null,
+                    "NetworkID": "666b97b1389b47db6604fdbb8232626bb232ec26690a00fc0ea6481c111d96a6",
+                    "EndpointID": "",
+                    "Gateway": "",
+                    "IPAddress": "",
+                    "IPPrefixLen": 0,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "nw-admin",
+                        "274e9bf3b8e3"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "61ec73c4478553be17e104caa265e175f88cd0f1d08c2197590b8aedf3f8fef2",
+        "Created": "2026-12-02T11:04:34.401136473Z",
+        "Path": "gunicron",
+        "Args": [
+            "-b",
+            "0.0.0.0:8000",
+            "app:app"
+        ],
+        "State": {
+            "Status": "created",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 127,
+            "Error": "failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: \"gunicron\": executable file not found in $PATH: unknown",
+            "StartedAt": "0001-01-01T00:00:00Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:86b351b1c92d01278a4e0418ec0469b2f4aab94ceb032e7935be9a8947acf378",
+        "ResolvConfPath": "/var/lib/docker/containers/61ec73c4478553be17e104caa265e175f88cd0f1d08c2197590b8aedf3f8fef2/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/61ec73c4478553be17e104caa265e175f88cd0f1d08c2197590b8aedf3f8fef2/hostname",
+        "HostsPath": "/var/lib/docker/containers/61ec73c4478553be17e104caa265e175f88cd0f1d08c2197590b8aedf3f8fef2/hosts",
+        "LogPath": "/var/lib/docker/containers/61ec73c4478553be17e104caa265e175f88cd0f1d08c2197590b8aedf3f8fef2/61ec73c4478553be17e104caa265e175f88cd0f1d08c2197590b8aedf3f8fef2-json.log",
+        "Name": "/nw-worker",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {
+                    "max-file": "3",
+                    "max-size": "10m"
+                }
+            },
+            "NetworkMode": "northwind-net",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": [],
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": [],
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "LowerDir": "/var/lib/docker/overlay2/e043769f473f024fda421fa50bbd1887fdad4ec7e6aa96811fbfa40a6c838c48-init/diff:/var/lib/docker/overlay2/dxgkkz2huime6fmrcveg83sq6/diff:/var/lib/docker/overlay2/z9tiaxp83yy0yoe4tcwedtoxz/diff:/var/lib/docker/overlay2/q0zh3srjg8snx2mp0w7fy53ey/diff:/var/lib/docker/overlay2/i0u5y2i80cfxd1gurva8tyx8h/diff:/var/lib/docker/overlay2/b38da98060a8b2b974448cbc66c9b525dfc65108605ccf390797318eeec1f7a4/diff:/var/lib/docker/overlay2/ff3418b2da639baf158531b3fc6d023a77f088902ad3da6211b3dbcc88bcb8c2/diff:/var/lib/docker/overlay2/2b6d9329a2046725721dcca48d17e03b42c0f31700ae7e92fe204c50cfc81502/diff:/var/lib/docker/overlay2/ae6ee05137cf920b2388f5f61070aff537cac15e9a5ff802ed49a5ada1cf8ed7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/e043769f473f024fda421fa50bbd1887fdad4ec7e6aa96811fbfa40a6c838c48/merged",
+                "UpperDir": "/var/lib/docker/overlay2/e043769f473f024fda421fa50bbd1887fdad4ec7e6aa96811fbfa40a6c838c48/diff",
+                "WorkDir": "/var/lib/docker/overlay2/e043769f473f024fda421fa50bbd1887fdad4ec7e6aa96811fbfa40a6c838c48/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "61ec73c44785",
+            "Domainname": "",
+            "User": "app",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "REDIS_HOST=redis",
+                "PATH=/opt/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "APP_VERSION=1.0.0"
+            ],
+            "Cmd": [
+                "gunicron",
+                "-b",
+                "0.0.0.0:8000",
+                "app:app"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "python",
+                    "-c",
+                    "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).status == 200 else 1)"
+                ],
+                "Interval": 10000000000,
+                "Timeout": 3000000000,
+                "StartPeriod": 5000000000,
+                "Retries": 3
+            },
+            "Image": "localhost:5000/northwind/api:1.0.0",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "OnBuild": null,
+            "Labels": {
+                "org.opencontainers.image.title": "northwind-api",
+                "org.opencontainers.image.vendor": "Northwind Analytics",
+                "org.opencontainers.image.version": "1.0.0"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "",
+            "SandboxKey": "",
+            "Ports": {},
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "northwind-net": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": null,
+                    "MacAddress": "",
+                    "DriverOpts": null,
+                    "NetworkID": "666b97b1389b47db6604fdbb8232626bb232ec26690a00fc0ea6481c111d96a6",
+                    "EndpointID": "",
+                    "Gateway": "",
+                    "IPAddress": "",
+                    "IPPrefixLen": 0,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "nw-worker",
+                        "61ec73c44785"
+                    ]
+                }
+            }
+        }
+    }
+]

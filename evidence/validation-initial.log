@@ -1,0 +1,47 @@
+== Task 1: engine ==
+PASS  Docker server is 27.5.1
+PASS  User is in docker group
+PASS  Live restore enabled
+PASS  Default log max-size is 10m
+== Task 2: images ==
+PASS  layer-demo shares alpine base layer
+PASS  Saved image archive exists
+== Task 3: isolation and limits ==
+PASS  limited has 256m memory limit
+PASS  limited has pids limit 50
+PASS  oom-test was OOM killed
+== Task 4: image build ==
+PASS  Image runs as non-root user
+PASS  Image has a healthcheck
+PASS  Image smaller than 250 MB
+PASS  No .env baked into image
+PASS  .dockerignore excludes .env
+== Task 5: registry ==
+PASS  Registry catalog has northwind/api
+PASS  Registry has tags 1.0.0 and 1.1.0
+== Task 6: networking ==
+PASS  northwind-net subnet 172.30.0.0/24
+FAIL  Alias api resolves to 2 replicas
+PASS  toolbox attached to two networks
+== Task 7: storage and hardening ==
+PASS  Container registry is running
+PASS  Container redis is running
+PASS  Container api1 is running
+PASS  Container api2 is running
+PASS  Container proxy is running
+PASS  redis uses named volume redis-data
+PASS  api1 read-only root fs
+PASS  api1 drops ALL capabilities
+PASS  api1 is healthy
+PASS  Proxy serves counter via Redis
+PASS  Proxy adds X-Served-By header
+PASS  Proxy config is mounted read-only
+PASS  Redis backup archive exists
+== Task 8: operations ==
+PASS  crashy restarted exactly 3 times
+PASS  nw-batch fixed (exit 0, no OOM)
+PASS  nw-report reaches Redis
+PASS  nw-admin published on 8082
+PASS  nw-worker healthy
+
+Result: 36 passed, 1 failed

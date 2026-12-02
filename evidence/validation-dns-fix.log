@@ -1,0 +1,60 @@
+========== VERIFY DNS COMPATIBILITY TEST ==========
+ DNS COMPATIBILITY TEST PASSED
+
+========== VERIFY LIVE RESTORE ==========
+PASS: Live restore enabled
+
+========== PRESERVE EXISTING DAEMON CONFIGURATION ==========
+
+========== RECORD RUNNING CONTAINER IDENTITIES ==========
+
+========== PREPARE UPDATED DAEMON CONFIGURATION ==========
+{
+  "storage-driver": "overlay2",
+  "log-driver": "json-file",
+  "log-opts": {
+    "max-size": "10m",
+    "max-file": "3"
+  },
+  "live-restore": true,
+  "dns-search": [
+    "."
+  ]
+}
+configuration OK
+
+========== APPLY VALIDATED CONFIGURATION ==========
+active
+
+========== VERIFY RUNNING CONTAINERS PRESERVED ==========
+PASS: Container processes and start times preserved
+
+========== EXECUTE EXACT ORIGINAL DNS CHECK ==========
+Server:		127.0.0.11
+Address:	127.0.0.11:53
+
+Non-authoritative answer:
+
+Non-authoritative answer:
+Name:	api
+Address: 172.30.0.4
+Name:	api
+Address: 172.30.0.3
+
+Resolved replicas: 2
+
+========== VERIFY ORIGINAL DAEMON SETTINGS ==========
+true
+
+========== VERIFY APPLICATION HEALTH ==========
+{"status":"ok"}
+
+
+========== VERIFY ORIGINAL VALIDATOR CHECKSUM ==========
+validate.sh: OK
+
+==============================================
+ DNS ENVIRONMENT FIX COMPLETED
+ RUNNING CONTAINERS PRESERVED
+ ORIGINAL VALIDATOR UNCHANGED
+==============================================

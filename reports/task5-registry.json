@@ -1,0 +1,14 @@
+{
+  "registry": "localhost:5000",
+  "repository": "northwind/api",
+  "versions": {
+    "1.0.0": "sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f",
+    "1.1.0": "sha256:aec96637338ef7e43c4d24817cdb4e6fcc3296a85bb14a8bf7110ac6631dc7be"
+  },
+  "layer_comparison": {
+    "v1_layers": 8,
+    "v2_layers": 8,
+    "shared_layers": 4
+  },
+  "digest_deployment_verified": true
+}

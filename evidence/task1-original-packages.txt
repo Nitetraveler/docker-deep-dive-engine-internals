@@ -1,0 +1,6 @@
+ii  containerd.io                                 2.4.1-2~ubuntu.24.04~noble                       amd64        An open and reliable container runtime
+ii  docker-buildx-plugin                          0.38.0-1~ubuntu.24.04~noble                      amd64        Docker Buildx plugin extends build capabilities with BuildKit.
+ii  docker-ce                                     5:29.9.0-1~ubuntu.24.04~noble                    amd64        Docker: the open-source application container engine
+ii  docker-ce-cli                                 5:29.9.0-1~ubuntu.24.04~noble                    amd64        Docker CLI: the open-source application container engine
+ii  docker-ce-rootless-extras                     5:29.9.0-1~ubuntu.24.04~noble                    amd64        Rootless support for Docker.
+ii  docker-compose-plugin                         5.6.0-1~ubuntu.24.04~noble                       amd64        Docker Compose (V2) plugin for the Docker CLI.

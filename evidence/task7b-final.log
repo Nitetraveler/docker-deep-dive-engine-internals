@@ -1,0 +1,91 @@
+========== TASK 7.4 NGINX REVERSE PROXY ==========
+800a28d34117b82d2b88f03cc6f8e28f5d5f451e23846e1e41fc009747f0fb7a
+ok
+
+========== VERIFY LOAD BALANCING ==========
+{"host":"api1","hits":4,"uid":10001,"version":"1.0.0"}
+{"host":"api2","hits":5,"uid":10001,"version":"1.0.0"}
+{"host":"api1","hits":6,"uid":10001,"version":"1.0.0"}
+{"host":"api2","hits":7,"uid":10001,"version":"1.0.0"}
+{"host":"api1","hits":8,"uid":10001,"version":"1.0.0"}
+{"host":"api2","hits":9,"uid":10001,"version":"1.0.0"}
+true
+PASS: Both replicas served requests
+
+========== VERIFY READ-ONLY CONFIGURATION ==========
+sh: can't create /etc/nginx/conf.d/northwind.conf: Read-only file system
+PASS: Configuration tampering blocked
+
+========== TASK 7.5 LIVE CONFIGURATION UPDATE ==========
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+2026/12/02 11:00:35 [notice] 34#34: signal process started
+served by northwind proxy
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Wed, 02 Dec 2026 11:00:37 GMT
+Content-Type: application/json
+Content-Length: 89
+Connection: keep-alive
+X-Served-By: northwind-proxy
+
+X-Served-By: northwind-proxy
+PASS: Configuration reloaded without container restart
+
+========== TASK 7.6 BACK UP REDIS ==========
+OK
+-rw-r--r-- 1 root root 473 Dec  2 11:00 /home/ubuntu/docker-lab/backup/redis-data.tgz
+./
+./appendonlydir/
+./appendonlydir/appendonly.aof.manifest
+./appendonlydir/appendonly.aof.1.base.rdb
+./appendonlydir/appendonly.aof.1.incr.aof
+./dump.rdb
+f177888cc563497ff697bc6a4a75c31549918abf3d2da9b677e0e3c59c00ea9f  /home/ubuntu/docker-lab/backup/redis-data.tgz
+
+========== RESTORE INTO FRESH VOLUME ==========
+redis-restore
+7da3fdc7105de245febe4f698cfcb5bb13649be48596ad0cb050add8f13e1d6d
+live:     10
+restored: 10
+PASS: Backup restoration verified
+{
+  "live_counter": 10,
+  "restored_counter": 10,
+  "backup_bytes": 473,
+  "restoration_verified": true
+}
+redis-verify
+
+========== ORIGINAL TASK 7 VERIFICATION ==========
+redis-data
+/api1 ro=true caps=[ALL] health=healthy
+/api2 ro=true caps=[ALL] health=healthy
+proxy -> api -> redis: OK
+backup: OK
+
+========== SAVE FINAL RUNTIME EVIDENCE ==========
+NAMES      STATUS                        PORTS
+proxy      Up 8 seconds                  127.0.0.1:8080->80/tcp
+api2       Up About a minute (healthy)   8000/tcp
+api1       Up About a minute (healthy)   8000/tcp
+redis      Up About a minute             6379/tcp
+toolbox    Up 2 minutes
+registry   Up 4 minutes                  127.0.0.1:5000->5000/tcp
+limited    Up 8 minutes
+
+========== HOST RESOURCE SAFETY ==========
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.6Gi       256Mi        12Mi       2.2Gi       2.1Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G  9.4G   19G  34% /
+
+==============================================
+ TASK 7 COMPLETED - ALL CHECKS PASSED
+ PERSISTENT STORAGE VERIFIED
+ RUNTIME HARDENING VERIFIED
+ LOAD BALANCING VERIFIED
+ LIVE CONFIGURATION RELOAD VERIFIED
+ BACKUP AND RESTORE VERIFIED
+==============================================

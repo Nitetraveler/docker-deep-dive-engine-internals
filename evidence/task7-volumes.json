@@ -1,0 +1,29 @@
+[
+    {
+        "CreatedAt": "2026-12-02T10:59:09Z",
+        "Driver": "local",
+        "Labels": null,
+        "Mountpoint": "/var/lib/docker/volumes/redis-data/_data",
+        "Name": "redis-data",
+        "Options": null,
+        "Scope": "local"
+    },
+    {
+        "CreatedAt": "2026-12-02T11:00:40Z",
+        "Driver": "local",
+        "Labels": null,
+        "Mountpoint": "/var/lib/docker/volumes/redis-restore/_data",
+        "Name": "redis-restore",
+        "Options": null,
+        "Scope": "local"
+    },
+    {
+        "CreatedAt": "2026-12-02T10:55:55Z",
+        "Driver": "local",
+        "Labels": null,
+        "Mountpoint": "/var/lib/docker/volumes/registry-data/_data",
+        "Name": "registry-data",
+        "Options": null,
+        "Scope": "local"
+    }
+]

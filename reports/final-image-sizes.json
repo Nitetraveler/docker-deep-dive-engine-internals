@@ -1,0 +1,34 @@
+[
+  {
+    "tags": [
+      "northwind/api:naive"
+    ],
+    "bytes": 504939774
+  },
+  {
+    "tags": [
+      "northwind/api:1.0.0",
+      "localhost:5000/northwind/api:1.0.0"
+    ],
+    "bytes": 139401563
+  },
+  {
+    "tags": [
+      "northwind/api:1.1.0",
+      "localhost:5000/northwind/api:1.1.0"
+    ],
+    "bytes": 139401563
+  },
+  {
+    "tags": [
+      "layer-demo:1"
+    ],
+    "bytes": 13135484
+  },
+  {
+    "tags": [
+      "alpine:3.20"
+    ],
+    "bytes": 7807582
+  }
+]

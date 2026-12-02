@@ -1,0 +1,81 @@
+name: nwc
+services:
+  api:
+    deploy:
+      replicas: 2
+    restart: unless-stopped
+    cap_drop:
+      - ALL
+    cpus: 0.5
+    environment:
+      REDIS_HOST: redis
+    image: localhost:5000/northwind/api:1.0.0
+    mem_limit: "268435456"
+    memswap_limit: "268435456"
+    networks:
+      backend: null
+      frontend: null
+    pids_limit: 100
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    depends_on:
+      redis:
+        condition: service_healthy
+        required: true
+  proxy:
+    restart: unless-stopped
+    image: nginx:1.27-alpine
+    networks:
+      frontend: null
+    volumes:
+      - type: bind
+        source: /home/ubuntu/docker-lab/compose/conf.d
+        target: /etc/nginx/conf.d
+        read_only: true
+        bind: {}
+    depends_on:
+      api:
+        condition: service_healthy
+        required: true
+    ports:
+      - mode: ingress
+        host_ip: 127.0.0.1
+        target: 80
+        published: "9080"
+        protocol: tcp
+  redis:
+    restart: unless-stopped
+    command:
+      - redis-server
+      - --appendonly
+      - "yes"
+    image: redis:7.2-alpine
+    networks:
+      backend: null
+    volumes:
+      - type: volume
+        source: redis-data
+        target: /data
+        volume: {}
+    healthcheck:
+      test:
+        - CMD
+        - redis-cli
+        - ping
+      timeout: 2s
+      interval: 3s
+      retries: 10
+networks:
+  backend:
+    name: nwc_backend
+    driver: bridge
+    internal: true
+  frontend:
+    name: nwc_frontend
+    driver: bridge
+volumes:
+  redis-data:
+    name: nwc_redis-data

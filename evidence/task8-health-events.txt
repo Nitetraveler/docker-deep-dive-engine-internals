@@ -1,0 +1,16 @@
+create
+start
+exec_create: /bin/sh -c test -f /tmp/ok
+exec_start: /bin/sh -c test -f /tmp/ok
+exec_die
+health_status: healthy
+exec_create: rm /tmp/ok
+exec_start: rm /tmp/ok
+exec_die
+exec_create: /bin/sh -c test -f /tmp/ok
+exec_start: /bin/sh -c test -f /tmp/ok
+exec_die
+exec_create: /bin/sh -c test -f /tmp/ok
+exec_start: /bin/sh -c test -f /tmp/ok
+exec_die
+health_status: unhealthy

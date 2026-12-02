@@ -1,0 +1,21 @@
+The push refers to repository [localhost:5000/northwind/api]
+e6519e42ac8b: Preparing
+5fe236a01593: Preparing
+84d9da6bb6e5: Preparing
+e880d189b1eb: Preparing
+7283aa262939: Preparing
+e1beed03d15a: Preparing
+dc8af65e94dc: Preparing
+54ae9782e24f: Preparing
+e1beed03d15a: Waiting
+dc8af65e94dc: Waiting
+54ae9782e24f: Waiting
+7283aa262939: Layer already exists
+e1beed03d15a: Layer already exists
+dc8af65e94dc: Layer already exists
+54ae9782e24f: Layer already exists
+e880d189b1eb: Pushed
+5fe236a01593: Pushed
+e6519e42ac8b: Pushed
+84d9da6bb6e5: Pushed
+1.1.0: digest: sha256:aec96637338ef7e43c4d24817cdb4e6fcc3296a85bb14a8bf7110ac6631dc7be size: 1991

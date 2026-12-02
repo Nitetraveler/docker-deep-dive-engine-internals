@@ -1,0 +1,194 @@
+========== CURRENT CONTAINER STATUS ==========
+NAMES       STATUS
+nw-worker   Up 5 minutes (healthy)
+nw-admin    Up 5 minutes (healthy)
+nw-report   Up 5 minutes (healthy)
+proxy       Up 9 minutes
+api2        Up 10 minutes (healthy)
+api1        Up 10 minutes (healthy)
+redis       Up 7 minutes
+toolbox     Up 12 minutes
+registry    Up 14 minutes
+limited     Up 17 minutes
+
+========== INSPECT HEALTHCHECK DETAILS ==========
+
+----- api1 -----
+{
+  "Status": "healthy",
+  "FailingStreak": 0,
+  "RecentChecks": [
+    {
+      "Start": "2026-12-02T11:09:23.051759436Z",
+      "End": "2026-12-02T11:09:24.689912614Z",
+      "ExitCode": 0,
+      "Output": ""
+    },
+    {
+      "Start": "2026-12-02T11:09:34.690470223Z",
+      "End": "2026-12-02T11:09:36.420032927Z",
+      "ExitCode": 0,
+      "Output": ""
+    },
+    {
+      "Start": "2026-12-02T11:09:46.420928774Z",
+      "End": "2026-12-02T11:09:47.776824222Z",
+      "ExitCode": 0,
+      "Output": ""
+    }
+  ]
+}
+
+----- api2 -----
+{
+  "Status": "healthy",
+  "FailingStreak": 0,
+  "RecentChecks": [
+    {
+      "Start": "2026-12-02T11:09:23.096038614Z",
+      "End": "2026-12-02T11:09:24.781775019Z",
+      "ExitCode": 0,
+      "Output": ""
+    },
+    {
+      "Start": "2026-12-02T11:09:34.783762406Z",
+      "End": "2026-12-02T11:09:36.44913759Z",
+      "ExitCode": 0,
+      "Output": ""
+    },
+    {
+      "Start": "2026-12-02T11:09:46.450072558Z",
+      "End": "2026-12-02T11:09:47.891324583Z",
+      "ExitCode": 0,
+      "Output": ""
+    }
+  ]
+}
+
+----- nw-report -----
+{
+  "Status": "healthy",
+  "FailingStreak": 0,
+  "RecentChecks": [
+    {
+      "Start": "2026-12-02T11:09:23.028243471Z",
+      "End": "2026-12-02T11:09:24.711317743Z",
+      "ExitCode": 0,
+      "Output": ""
+    },
+    {
+      "Start": "2026-12-02T11:09:34.712224782Z",
+      "End": "2026-12-02T11:09:36.400366916Z",
+      "ExitCode": 0,
+      "Output": ""
+    },
+    {
+      "Start": "2026-12-02T11:09:46.40190326Z",
+      "End": "2026-12-02T11:09:47.814564571Z",
+      "ExitCode": 0,
+      "Output": ""
+    }
+  ]
+}
+
+----- nw-admin -----
+{
+  "Status": "healthy",
+  "FailingStreak": 0,
+  "RecentChecks": [
+    {
+      "Start": "2026-12-02T11:09:23.079350647Z",
+      "End": "2026-12-02T11:09:24.648381112Z",
+      "ExitCode": 0,
+      "Output": ""
+    },
+    {
+      "Start": "2026-12-02T11:09:34.649161776Z",
+      "End": "2026-12-02T11:09:36.160656931Z",
+      "ExitCode": 0,
+      "Output": ""
+    },
+    {
+      "Start": "2026-12-02T11:09:46.162128233Z",
+      "End": "2026-12-02T11:09:47.015007147Z",
+      "ExitCode": 0,
+      "Output": ""
+    }
+  ]
+}
+
+----- nw-worker -----
+{
+  "Status": "healthy",
+  "FailingStreak": 0,
+  "RecentChecks": [
+    {
+      "Start": "2026-12-02T11:09:23.014826012Z",
+      "End": "2026-12-02T11:09:24.735952188Z",
+      "ExitCode": 0,
+      "Output": ""
+    },
+    {
+      "Start": "2026-12-02T11:09:34.737320635Z",
+      "End": "2026-12-02T11:09:36.387800166Z",
+      "ExitCode": 0,
+      "Output": ""
+    },
+    {
+      "Start": "2026-12-02T11:09:46.388805181Z",
+      "End": "2026-12-02T11:09:47.793610314Z",
+      "ExitCode": 0,
+      "Output": ""
+    }
+  ]
+}
+
+========== VERIFY APPLICATION PROCESSES ==========
+----- api1 -----
+{"status":"ok"}
+
+127.0.0.1 - - [02/Dec/2026:11:09:12 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+127.0.0.1 - - [02/Dec/2026:11:09:24 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+127.0.0.1 - - [02/Dec/2026:11:09:36 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+127.0.0.1 - - [02/Dec/2026:11:09:47 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+127.0.0.1 - - [02/Dec/2026:11:09:57 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+----- nw-worker -----
+{"status":"ok"}
+
+127.0.0.1 - - [02/Dec/2026:11:09:12 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+127.0.0.1 - - [02/Dec/2026:11:09:24 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+127.0.0.1 - - [02/Dec/2026:11:09:36 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+127.0.0.1 - - [02/Dec/2026:11:09:47 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+127.0.0.1 - - [02/Dec/2026:11:09:59 +0000] "GET /health HTTP/1.1" 200 16 "-" "Python-urllib/3.12"
+
+========== WAIT FOR HEALTHCHECK STABILIZATION ==========
+Attempt 1: api1=healthy nw-worker=healthy
+
+========== VERIFY FINAL HEALTH STATUS ==========
+/api1 health=healthy restarts=0
+PASS: api1 healthy
+/nw-worker health=healthy restarts=0
+PASS: nw-worker healthy
+
+========== VERIFY DNS FIX PRESERVED ==========
+Server:		127.0.0.11
+Address:	127.0.0.11:53
+
+Non-authoritative answer:
+
+Non-authoritative answer:
+Name:	api
+Address: 172.30.0.4
+Name:	api
+Address: 172.30.0.3
+
+PASS: Both DNS replica addresses resolved
+
+========== VERIFY ORIGINAL VALIDATOR ==========
+validate.sh: OK
+
+==============================================
+ HEALTHCHECK STABILIZATION PASSED
+ DNS FIX PRESERVED
+ READY FOR FINAL VALIDATION
+==============================================

@@ -1,0 +1,10 @@
+{
+  "project": "nwc",
+  "replicas": 2,
+  "network_isolation_verified": true,
+  "redis_internal_network": true,
+  "counter_before_shutdown": 6,
+  "counter_after_recreation": 6,
+  "counter_after_next_request": 7,
+  "persistence_verified": true
+}

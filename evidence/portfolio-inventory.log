@@ -1,0 +1,265 @@
+========== VERIFY FINAL VALIDATION ==========
+{
+  "author": "Tariq Hussain",
+  "total_checks": 37,
+  "passed": 37,
+  "failed": 0,
+  "score_percent": 100,
+  "original_validator_sha256": "1fc3e675b40234a5586a324926ad9309879d9128810160c0beb593dae46c3788",
+  "challenge": "PASS"
+}
+validate.sh: OK
+
+========== VERIFY ALL COMPLETION MARKERS ==========
+ CHALLENGE COMPLETED - ALL CHECKS PASSED
+ TASK 1 COMPLETED - ALL CHECKS PASSED
+ TASK 2 COMPLETED - ALL CHECKS PASSED
+ TASK 1 COMPLETED - ALL CHECKS PASSED
+ TASK 3 COMPLETED - ALL CHECKS PASSED
+ TASK 4 COMPLETED - ALL CHECKS PASSED
+ TASK 5 COMPLETED - ALL CHECKS PASSED
+ TASK 6 COMPLETED - ALL CHECKS PASSED
+ TASK 7 COMPLETED - ALL CHECKS PASSED
+ TASK 8 COMPLETED - ALL CHECKS PASSED
+ CHALLENGE COMPLETED - ALL CHECKS PASSED
+ CHALLENGE COMPLETED
+ TECHNICAL LAB COMPLETION: 100%
+
+========== PROJECT DIRECTORY INVENTORY ==========
+.
+├── app
+│   ├── .dockerignore
+│   ├── Dockerfile
+│   ├── Dockerfile.naive
+│   ├── app.py
+│   └── requirements.txt
+├── backup
+│   └── redis-data.tgz
+├── bin
+│   └── nw-hit
+├── compose
+│   ├── compose.yaml
+│   └── conf.d
+├── evidence
+│   ├── challenge-containers.json
+│   ├── challenge-deployment.log
+│   ├── challenge-final.log
+│   ├── challenge-isolation.txt
+│   ├── challenge-networks.json
+│   ├── challenge-redis-routes.txt
+│   ├── challenge-requests.jsonl
+│   ├── challenge-resolved-compose.yaml
+│   ├── challenge-service-logs.txt
+│   ├── challenge-services.json
+│   ├── daemon-after-dns.json
+│   ├── daemon-before-dns.json
+│   ├── dns-fix-containers-after.txt
+│   ├── dns-fix-containers-before.txt
+│   ├── final-completion.log
+│   ├── original-validator.sha256
+│   ├── portfolio-inventory.log
+│   ├── task1-daemon.json
+│   ├── task1-final.log
+│   ├── task1-original-docker-info.txt
+│   ├── task1-original-docker-version.txt
+│   ├── task1-original-packages.txt
+│   ├── task1a-preparation.log
+│   ├── task1b-installation.log
+│   ├── task2-alpine-manifest.json
+│   ├── task2-final.log
+│   ├── task2-image-archive.sha256
+│   ├── task3-container-inspect.json
+│   ├── task3-final.log
+│   ├── task4-api-test-inspect.json
+│   ├── task4-gunicorn.log
+│   ├── task4-hardened-build.log
+│   ├── task4-hardened-rebuild.log
+│   ├── task4-health.json
+│   ├── task4-image-inspect.json
+│   ├── task4-naive-build.log
+│   ├── task4-naive-rebuild.log
+│   ├── task4-no-redis.json
+│   ├── task4a-final.log
+│   ├── task4b-final.log
+│   ├── task5-catalog.json
+│   ├── task5-final.log
+│   ├── task5-manifest-1.0.0.headers
+│   ├── task5-manifest-1.1.0.headers
+│   ├── task5-push-v1.0.0.log
+│   ├── task5-push-v1.1.0.log
+│   ├── task5-tags.json
+│   ├── task5-v1.0.0-layers.json
+│   ├── task5-v1.1.0-layers.json
+│   ├── task6-container-inspect.json
+│   ├── task6-dnat.txt
+│   ├── task6-dns.txt
+│   ├── task6-final.log
+│   ├── task6-firewall-rules.txt
+│   ├── task6-network-inspect.json
+│   ├── task6-published-api.json
+│   ├── task6-routes-after.txt
+│   ├── task6-routes-before.txt
+│   ├── task6-shared-counter.jsonl
+│   ├── task7-backup.sha256
+│   ├── task7-final-inspect.json
+│   ├── task7-hardened-containers.json
+│   ├── task7-load-balancing.jsonl
+│   ├── task7-proxy-before.conf
+│   ├── task7-proxy-headers.txt
+│   ├── task7-volumes.json
+│   ├── task7a-final.log
+│   ├── task7b-final.log
+│   ├── task8-broken-containers.json
+│   ├── task8-crashy-events.txt
+│   ├── task8-fixed-containers.json
+│   ├── task8-health-events.txt
+│   ├── task8-incident-diagnostics.txt
+│   ├── task8-log-config.json
+│   ├── task8-port-conflict.txt
+│   ├── task8-redis-outage.json
+│   ├── task8-redis-recovery.json
+│   ├── task8-report-dns.txt
+│   ├── task8-report-failure.txt
+│   ├── task8-report-recovered.json
+│   ├── task8-unhealthy.json
+│   ├── task8a-final.log
+│   ├── task8b-final.log
+│   ├── validation-dns-compatibility-test.txt
+│   ├── validation-dns-fix.log
+│   ├── validation-dns-fixed.txt
+│   ├── validation-dns-recheck.txt
+│   ├── validation-dns-test.log
+│   ├── validation-final.log
+│   ├── validation-health-recovery.log
+│   └── validation-initial.log
+├── lab.sh
+├── layers
+│   ├── Dockerfile
+│   └── layer-demo.tar
+├── portfolio
+├── proxy
+│   └── conf.d
+├── reports
+│   ├── challenge-results.json
+│   ├── final-validation.json
+│   ├── task4-cache-comparison.json
+│   ├── task4-image-comparison.json
+│   ├── task5-layer-comparison.json
+│   ├── task5-registry.json
+│   └── task7-backup-restore.json
+├── troubleshoot
+│   ├── break-things.sh
+│   └── findings.md
+└── validate.sh
+
+13 directories, 112 files
+
+========== ACTUAL MEASURED REPORTS ==========
+
+----- reports/challenge-results.json -----
+{
+  "project": "nwc",
+  "replicas": 2,
+  "network_isolation_verified": true,
+  "redis_internal_network": true,
+  "counter_before_shutdown": 6,
+  "counter_after_recreation": 6,
+  "counter_after_next_request": 7,
+  "persistence_verified": true
+}
+
+----- reports/final-validation.json -----
+{
+  "author": "Tariq Hussain",
+  "total_checks": 37,
+  "passed": 37,
+  "failed": 0,
+  "score_percent": 100,
+  "original_validator_sha256": "1fc3e675b40234a5586a324926ad9309879d9128810160c0beb593dae46c3788",
+  "challenge": "PASS"
+}
+
+----- reports/task4-cache-comparison.json -----
+{
+  "naive_rebuild_seconds": 5,
+  "hardened_rebuild_seconds": 0
+}
+
+----- reports/task4-image-comparison.json -----
+{
+  "naive_bytes": 557368790,
+  "hardened_bytes": 139401539,
+  "saved_bytes": 417967251,
+  "reduction_percent": 74.98935327900222,
+  "naive_build_seconds": 38,
+  "hardened_build_seconds": 9
+}
+
+----- reports/task5-layer-comparison.json -----
+{
+  "v1_layers": 8,
+  "v2_layers": 8,
+  "shared_layers": 4
+}
+
+----- reports/task5-registry.json -----
+{
+  "registry": "localhost:5000",
+  "repository": "northwind/api",
+  "versions": {
+    "1.0.0": "sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f",
+    "1.1.0": "sha256:aec96637338ef7e43c4d24817cdb4e6fcc3296a85bb14a8bf7110ac6631dc7be"
+  },
+  "layer_comparison": {
+    "v1_layers": 8,
+    "v2_layers": 8,
+    "shared_layers": 4
+  },
+  "digest_deployment_verified": true
+}
+
+----- reports/task7-backup-restore.json -----
+{
+  "live_counter": 10,
+  "restored_counter": 10,
+  "backup_bytes": 473,
+  "restoration_verified": true
+}
+
+========== PROJECT SIZE ==========
+64M	.
+764K	evidence
+32K	reports
+14M	layers
+51M	app
+8.0K	backup
+16K	compose
+
+========== LARGE FILES ==========
+52428800 bytes  ./app/debug-dump.bin
+
+========== EVIDENCE FILE COUNT ==========
+91
+
+========== PORTFOLIO GRAPHICS TOOLS ==========
+Python 3.12.3
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'matplotlib'
+
+========== GITHUB CLI ==========
+
+========== EXISTING GIT REPOSITORY ==========
+Git repository not initialized
+
+========== HOST RESOURCE SAFETY ==========
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.8Gi       387Mi        15Mi       1.8Gi       1.9Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G  9.4G   19G  34% /
+
+==============================================
+ PORTFOLIO INVENTORY COMPLETED
+ READY FOR GRAPHICS AND DOCUMENTATION
+==============================================

@@ -1,0 +1,129 @@
+========== FIX DUPLICATE APT REPOSITORY ==========
+PASS: Duplicate repository corrected
+
+========== CHECK EXISTING DOCKER RESOURCES ==========
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+IMAGE   ID             DISK USAGE   CONTENT SIZE   EXTRA
+DRIVER    VOLUME NAME
+
+========== PRESERVE ORIGINAL CONFIGURATION ==========
+
+========== INSTALL PINNED DOCKER ENGINE ==========
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages were automatically installed and are no longer required:
+  libfwupd2 libwoff1 linux-aws-6.14-headers-6.14.0-1015
+  linux-aws-6.14-headers-6.14.0-1017 linux-aws-6.14-tools-6.14.0-1015
+  linux-aws-6.14-tools-6.14.0-1017 linux-headers-6.14.0-1015-aws
+  linux-headers-6.14.0-1017-aws linux-image-6.14.0-1015-aws
+  linux-image-6.14.0-1017-aws linux-modules-6.14.0-1015-aws
+  linux-modules-6.14.0-1017-aws linux-tools-6.14.0-1015-aws
+  linux-tools-6.14.0-1017-aws
+Use 'sudo apt autoremove' to remove them.
+Suggested packages:
+  aufs-tools cgroupfs-mount | cgroup-lite
+The following packages will be upgraded:
+  containerd.io docker-buildx-plugin docker-compose-plugin
+The following packages will be DOWNGRADED:
+  docker-ce docker-ce-cli
+3 upgraded, 0 newly installed, 2 downgraded, 0 to remove and 218 not upgraded.
+Need to get 91.1 MB of archives.
+After this operation, 8097 kB disk space will be freed.
+Get:1 https://download.docker.com/linux/ubuntu noble/stable amd64 containerd.io amd64 2.4.2-4~ubuntu.24.04~noble [23.3 MB]
+Get:2 https://download.docker.com/linux/ubuntu noble/stable amd64 docker-buildx-plugin amd64 0.39.1-1~ubuntu.24.04~noble [18.0 MB]
+Get:3 https://download.docker.com/linux/ubuntu noble/stable amd64 docker-ce-cli amd64 5:27.5.1-1~ubuntu.24.04~noble [15.2 MB]
+Get:4 https://download.docker.com/linux/ubuntu noble/stable amd64 docker-ce amd64 5:27.5.1-1~ubuntu.24.04~noble [26.1 MB]
+Get:5 https://download.docker.com/linux/ubuntu noble/stable amd64 docker-compose-plugin amd64 5.8.1-1~ubuntu.24.04~noble [8497 kB]
+Fetched 91.1 MB in 1s (83.7 MB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 258954 files and directories currently installed.)
+Preparing to unpack .../containerd.io_2.4.2-4~ubuntu.24.04~noble_amd64.deb ...
+Unpacking containerd.io (2.4.2-4~ubuntu.24.04~noble) over (2.4.1-2~ubuntu.24.04~noble) ...
+Preparing to unpack .../docker-buildx-plugin_0.39.1-1~ubuntu.24.04~noble_amd64.deb ...
+Unpacking docker-buildx-plugin (0.39.1-1~ubuntu.24.04~noble) over (0.38.0-1~ubuntu.24.04~noble) ...
+dpkg: warning: downgrading docker-ce-cli from 5:29.9.0-1~ubuntu.24.04~noble to 5:27.5.1-1~ubuntu.24.04~noble
+Preparing to unpack .../docker-ce-cli_5%3a27.5.1-1~ubuntu.24.04~noble_amd64.deb ...
+Unpacking docker-ce-cli (5:27.5.1-1~ubuntu.24.04~noble) over (5:29.9.0-1~ubuntu.24.04~noble) ...
+Replaced by files in installed package docker-ce (5:29.9.0-1~ubuntu.24.04~noble) ...
+dpkg: warning: downgrading docker-ce from 5:29.9.0-1~ubuntu.24.04~noble to 5:27.5.1-1~ubuntu.24.04~noble
+Preparing to unpack .../docker-ce_5%3a27.5.1-1~ubuntu.24.04~noble_amd64.deb ...
+Unpacking docker-ce (5:27.5.1-1~ubuntu.24.04~noble) over (5:29.9.0-1~ubuntu.24.04~noble) ...
+Preparing to unpack .../docker-compose-plugin_5.8.1-1~ubuntu.24.04~noble_amd64.deb ...
+Unpacking docker-compose-plugin (5.8.1-1~ubuntu.24.04~noble) over (5.6.0-1~ubuntu.24.04~noble) ...
+Setting up docker-buildx-plugin (0.39.1-1~ubuntu.24.04~noble) ...
+Setting up containerd.io (2.4.2-4~ubuntu.24.04~noble) ...
+Setting up docker-compose-plugin (5.8.1-1~ubuntu.24.04~noble) ...
+Setting up docker-ce-cli (5:27.5.1-1~ubuntu.24.04~noble) ...
+Setting up docker-ce (5:27.5.1-1~ubuntu.24.04~noble) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart NetworkManager.service
+ /etc/needrestart/restart.d/dbus.service
+ systemctl restart networkd-dispatcher.service
+
+No containers need to be restarted.
+
+User sessions running outdated binaries:
+ ubuntu @ session #1: gdm-x-session[1980]
+ ubuntu @ user manager service: at-spi-bus-laun[2140], gnome-session-b[2190], gnome-shell[2224], ibus-daemon[2421], sh[4450], systemd[1939]
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+docker-ce set on hold.
+docker-ce-cli set on hold.
+
+========== VERIFY ENGINE VERSION ==========
+Synchronizing state of docker.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable docker
+Client=27.5.1 Server=27.5.1
+PASS: Docker Engine 27.5.1
+
+========== CONFIGURE DOCKER DAEMON ==========
+configuration OK
+active
+
+========== VERIFY DAEMON CONFIGURATION ==========
+Driver=overlay2 Cgroup=systemd/v2 Logging=json-file LiveRestore=true
+{
+  "storage-driver": "overlay2",
+  "log-driver": "json-file",
+  "log-opts": {
+    "max-size": "10m",
+    "max-file": "3"
+  },
+  "live-restore": true
+}
+
+========== GRANT DOCKER SOCKET ACCESS ==========
+srw-rw---- 1 root docker 0 Dec  2 10:48 /var/run/docker.sock
+
+========== VERIFY ENGINE REST API ==========
+{
+  "Version": "27.5.1",
+  "ApiVersion": "1.47",
+  "Os": "linux",
+  "Arch": "amd64"
+}
+
+========== VERIFY DOCKER COMPOSE ==========
+Docker Compose version v5.8.1
+github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+
+========== VERIFY PACKAGE HOLDS ==========
+docker-ce
+docker-ce-cli
+gdm3
+nice-dcv-server
+nice-dcv-web-viewer
+nice-xdcv
+
+==============================================
+ TASK 1B INSTALLATION COMPLETED
+ DOCKER ENGINE 27.5.1 PINNED
+ OVERLAY2 AND CGROUP V2 VERIFIED
+ LIVE RESTORE ENABLED
+==============================================

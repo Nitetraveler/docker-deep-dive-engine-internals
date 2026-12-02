@@ -1,0 +1,10 @@
+Server:		127.0.0.11
+Address:	127.0.0.11:53
+
+Non-authoritative answer:
+
+Non-authoritative answer:
+Name:	api
+Address: 172.30.0.3
+Name:	api
+Address: 172.30.0.4

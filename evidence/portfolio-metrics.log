@@ -1,0 +1,211 @@
+========== COLLECT ALL MEASURED REPORTS ==========
+{
+  "author": "Tariq Hussain",
+  "project": "Docker Deep Dive I",
+  "completion_date": "2026-12-02",
+  "reports": {
+    "challenge-results": {
+      "project": "nwc",
+      "replicas": 2,
+      "network_isolation_verified": true,
+      "redis_internal_network": true,
+      "counter_before_shutdown": 6,
+      "counter_after_recreation": 6,
+      "counter_after_next_request": 7,
+      "persistence_verified": true
+    },
+    "final-validation": {
+      "author": "Tariq Hussain",
+      "total_checks": 37,
+      "passed": 37,
+      "failed": 0,
+      "score_percent": 100,
+      "original_validator_sha256": "1fc3e675b40234a5586a324926ad9309879d9128810160c0beb593dae46c3788",
+      "challenge": "PASS"
+    },
+    "task4-cache-comparison": {
+      "naive_rebuild_seconds": 5,
+      "hardened_rebuild_seconds": 0
+    },
+    "task4-image-comparison": {
+      "naive_bytes": 557368790,
+      "hardened_bytes": 139401539,
+      "saved_bytes": 417967251,
+      "reduction_percent": 74.98935327900222,
+      "naive_build_seconds": 38,
+      "hardened_build_seconds": 9
+    },
+    "task5-layer-comparison": {
+      "v1_layers": 8,
+      "v2_layers": 8,
+      "shared_layers": 4
+    },
+    "task5-registry": {
+      "registry": "localhost:5000",
+      "repository": "northwind/api",
+      "versions": {
+        "1.0.0": "sha256:9e763f4b410e5cb5b8c41f39760203623e859d1d85fdd46b4dd1a505aabc270f",
+        "1.1.0": "sha256:aec96637338ef7e43c4d24817cdb4e6fcc3296a85bb14a8bf7110ac6631dc7be"
+      },
+      "layer_comparison": {
+        "v1_layers": 8,
+        "v2_layers": 8,
+        "shared_layers": 4
+      },
+      "digest_deployment_verified": true
+    },
+    "task7-backup-restore": {
+      "live_counter": 10,
+      "restored_counter": 10,
+      "backup_bytes": 473,
+      "restoration_verified": true
+    }
+  }
+}
+
+PASS: Actual measured reports consolidated
+
+========== CAPTURE FINAL IMAGE SIZES ==========
+[
+  {
+    "tags": [
+      "northwind/api:naive"
+    ],
+    "bytes": 504939774
+  },
+  {
+    "tags": [
+      "northwind/api:1.0.0",
+      "localhost:5000/northwind/api:1.0.0"
+    ],
+    "bytes": 139401563
+  },
+  {
+    "tags": [
+      "northwind/api:1.1.0",
+      "localhost:5000/northwind/api:1.1.0"
+    ],
+    "bytes": 139401563
+  },
+  {
+    "tags": [
+      "layer-demo:1"
+    ],
+    "bytes": 13135484
+  },
+  {
+    "tags": [
+      "alpine:3.20"
+    ],
+    "bytes": 7807582
+  }
+]
+
+========== CAPTURE RUNTIME RESOURCE LIMITS ==========
+[
+  {
+    "name": "/limited",
+    "memory_bytes": 268435456,
+    "memory_swap_bytes": 268435456,
+    "nano_cpus": 500000000,
+    "pids_limit": 50,
+    "read_only": false,
+    "capabilities_dropped": null,
+    "security_options": null
+  },
+  {
+    "name": "/api1",
+    "memory_bytes": 268435456,
+    "memory_swap_bytes": 268435456,
+    "nano_cpus": 500000000,
+    "pids_limit": 100,
+    "read_only": true,
+    "capabilities_dropped": [
+      "ALL"
+    ],
+    "security_options": [
+      "no-new-privileges:true"
+    ]
+  },
+  {
+    "name": "/api2",
+    "memory_bytes": 268435456,
+    "memory_swap_bytes": 268435456,
+    "nano_cpus": 500000000,
+    "pids_limit": 100,
+    "read_only": true,
+    "capabilities_dropped": [
+      "ALL"
+    ],
+    "security_options": [
+      "no-new-privileges:true"
+    ]
+  },
+  {
+    "name": "/redis",
+    "memory_bytes": 268435456,
+    "memory_swap_bytes": 268435456,
+    "nano_cpus": 0,
+    "pids_limit": null,
+    "read_only": false,
+    "capabilities_dropped": null,
+    "security_options": null
+  }
+]
+
+========== CAPTURE VALIDATION RESULTS BY TASK ==========
+{
+  "Task 1: engine": {
+    "passed": 4,
+    "failed": 0
+  },
+  "Task 2: images": {
+    "passed": 2,
+    "failed": 0
+  },
+  "Task 3: isolation and limits": {
+    "passed": 3,
+    "failed": 0
+  },
+  "Task 4: image build": {
+    "passed": 5,
+    "failed": 0
+  },
+  "Task 5: registry": {
+    "passed": 2,
+    "failed": 0
+  },
+  "Task 6: networking": {
+    "passed": 3,
+    "failed": 0
+  },
+  "Task 7: storage and hardening": {
+    "passed": 13,
+    "failed": 0
+  },
+  "Task 8: operations": {
+    "passed": 5,
+    "failed": 0
+  }
+}
+PASS: All 37 original checks accounted for
+
+========== CHECK EVIDENCE FOR SENSITIVE CONTENT ==========
+REVIEW: evidence/challenge-containers.json: {'email address': 1}
+REVIEW: evidence/challenge-services.json: {'email address': 1}
+REVIEW: evidence/portfolio-setup.log: {'email address': 1}
+REVIEW: evidence/task1a-preparation.log: {'email address': 4}
+REVIEW: evidence/task7-final-inspect.json: {'email address': 1}
+
+Files requiring privacy review: 5
+No sensitive matching values displayed.
+No evidence files modified.
+
+========== VERIFY GITHUB AUTHENTICATION STATUS ==========
+You are not logged into any GitHub hosts. To log in, run: gh auth login
+
+==============================================
+ PORTFOLIO METRICS COLLECTION COMPLETED
+ ACTUAL MEASUREMENTS PRESERVED
+ READY FOR GRAPHICS GENERATION
+==============================================

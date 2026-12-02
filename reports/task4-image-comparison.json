@@ -1,0 +1,8 @@
+{
+  "naive_bytes": 557368790,
+  "hardened_bytes": 139401539,
+  "saved_bytes": 417967251,
+  "reduction_percent": 74.98935327900222,
+  "naive_build_seconds": 38,
+  "hardened_build_seconds": 9
+}

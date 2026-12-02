@@ -1,0 +1,76 @@
+========== TASK 8.1 LOG ROTATION ==========
+{"Type":"json-file","Config":{"max-file":"3","max-size":"10m"}}
+true
+-rw-r----- 1 root root 4.2K Dec  2 11:02 /var/lib/docker/containers/c192fbbc27c03093b686901077519ebd01ebe5a7e910f9d87c1b0d800ba4d545/c192fbbc27c03093b686901077519ebd01ebe5a7e910f9d87c1b0d800ba4d545-json.log
+172.30.0.6 - - [02/Dec/2026:11:00:35 +0000] "GET / HTTP/1.0" 200 88 "-" "curl/8.5.0"
+172.30.0.6 - - [02/Dec/2026:11:00:35 +0000] "GET / HTTP/1.0" 200 88 "-" "curl/8.5.0"
+172.30.0.6 - - [02/Dec/2026:11:00:37 +0000] "HEAD / HTTP/1.0" 200 0 "-" "curl/8.5.0"
+2026-12-02T11:00:37.746245024Z 172.30.0.1 - - [02/Dec/2026:11:00:37 +0000] "GET /proxy-info HTTP/1.1" 200 26 "-" "curl/8.5.0" "-"
+2026-12-02T11:00:37.757034664Z 172.30.0.1 - - [02/Dec/2026:11:00:37 +0000] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.5.0" "-"
+2026-12-02T11:00:42.116849322Z 172.30.0.1 - - [02/Dec/2026:11:00:42 +0000] "GET / HTTP/1.1" 200 89 "-" "curl/8.5.0" "-"
+PASS: Log rotation configured correctly
+
+========== TASK 8.2 RESTART POLICY ==========
+8ded6b7cd0a08783f4832f5935fcc69fad739b4225022ebca605d442a001835d
+starting at 11:02:23
+starting at 11:02:25
+starting at 11:02:28
+starting at 11:02:30
+restarts=3 status=exited exit=3
+create
+start
+die 3
+start
+die 3
+start
+die 3
+start
+PASS: Exactly three automatic restarts
+
+========== TASK 8.3 SIMULATE REDIS OUTAGE ==========
+redis
+Proxy returned HTTP 503
+/api1 healthy
+/api2 healthy
+PASS: Liveness remains healthy during dependency outage
+
+========== RESTORE REDIS SERVICE ==========
+redis
+Proxy returned HTTP 200
+PASS: Application recovered after Redis restart
+
+========== HEALTHCHECK TRANSITION TEST ==========
+7d84a3d8be9dfd85f37ece222fa188c83d23608765f26edfa3c1d21c2dc6be08
+PASS: Initial healthcheck healthy
+{
+  "Status": "unhealthy",
+  "FailingStreak": 2,
+  "last_exit": 1
+}
+true
+create
+start
+exec_create: /bin/sh -c test -f /tmp/ok
+exec_start: /bin/sh -c test -f /tmp/ok
+exec_die
+health_status: healthy
+exec_create: rm /tmp/ok
+exec_start: rm /tmp/ok
+exec_die
+exec_create: /bin/sh -c test -f /tmp/ok
+exec_start: /bin/sh -c test -f /tmp/ok
+exec_die
+exec_create: /bin/sh -c test -f /tmp/ok
+exec_start: /bin/sh -c test -f /tmp/ok
+exec_die
+health_status: unhealthy
+health_status: healthy
+health_status: unhealthy
+sick
+
+==============================================
+ TASK 8A COMPLETED - ALL CHECKS PASSED
+ LOG ROTATION VERIFIED
+ RESTART POLICY VERIFIED
+ LIVENESS AND HEALTH EVENTS VERIFIED
+==============================================

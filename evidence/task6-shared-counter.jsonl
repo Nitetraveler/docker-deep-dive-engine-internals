@@ -1,0 +1,5 @@
+{"hits":1,"host":"api1","message":"Hello from Northwind","uid":10001,"version":"1.0.0"}
+
+{"hits":2,"host":"api1","message":"Hello from Northwind","uid":10001,"version":"1.0.0"}
+
+{"hits":3,"host":"api2","message":"Hello from Northwind","uid":10001,"version":"1.0.0"}

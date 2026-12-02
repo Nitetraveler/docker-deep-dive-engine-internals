@@ -1,0 +1,50 @@
+[
+  {
+    "name": "/limited",
+    "memory_bytes": 268435456,
+    "memory_swap_bytes": 268435456,
+    "nano_cpus": 500000000,
+    "pids_limit": 50,
+    "read_only": false,
+    "capabilities_dropped": null,
+    "security_options": null
+  },
+  {
+    "name": "/api1",
+    "memory_bytes": 268435456,
+    "memory_swap_bytes": 268435456,
+    "nano_cpus": 500000000,
+    "pids_limit": 100,
+    "read_only": true,
+    "capabilities_dropped": [
+      "ALL"
+    ],
+    "security_options": [
+      "no-new-privileges:true"
+    ]
+  },
+  {
+    "name": "/api2",
+    "memory_bytes": 268435456,
+    "memory_swap_bytes": 268435456,
+    "nano_cpus": 500000000,
+    "pids_limit": 100,
+    "read_only": true,
+    "capabilities_dropped": [
+      "ALL"
+    ],
+    "security_options": [
+      "no-new-privileges:true"
+    ]
+  },
+  {
+    "name": "/redis",
+    "memory_bytes": 268435456,
+    "memory_swap_bytes": 268435456,
+    "nano_cpus": 0,
+    "pids_limit": null,
+    "read_only": false,
+    "capabilities_dropped": null,
+    "security_options": null
+  }
+]
